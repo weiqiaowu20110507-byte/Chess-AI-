@@ -1,0 +1,132 @@
+{
+  "current": {
+    "depth": 4,
+    "repeats": 3,
+    "positions": [
+      {
+        "name": "start",
+        "move": "e2e3",
+        "score": 29,
+        "main_nodes": 1594,
+        "qnodes": 1114,
+        "nodes": 2708,
+        "elapsed_seconds": 0.28222283406648785,
+        "pvs_null_window_searches": 42,
+        "pvs_researches": 0,
+        "lmr_researches": 4
+      },
+      {
+        "name": "italian",
+        "move": "c4d5",
+        "score": -235,
+        "main_nodes": 3270,
+        "qnodes": 6514,
+        "nodes": 9784,
+        "elapsed_seconds": 1.4734444170026109,
+        "pvs_null_window_searches": 37,
+        "pvs_researches": 0,
+        "lmr_researches": 3
+      },
+      {
+        "name": "qgd",
+        "move": "g1e2",
+        "score": 92,
+        "main_nodes": 2711,
+        "qnodes": 5611,
+        "nodes": 8322,
+        "elapsed_seconds": 1.3916259589605033,
+        "pvs_null_window_searches": 45,
+        "pvs_researches": 2,
+        "lmr_researches": 3
+      },
+      {
+        "name": "sicilian",
+        "move": "e1e2",
+        "score": 219,
+        "main_nodes": 2915,
+        "qnodes": 4951,
+        "nodes": 7866,
+        "elapsed_seconds": 1.1934178749797866,
+        "pvs_null_window_searches": 45,
+        "pvs_researches": 1,
+        "lmr_researches": 4
+      }
+    ],
+    "total_nodes": 28680,
+    "total_main_nodes": 10490,
+    "total_qnodes": 18190,
+    "total_elapsed_seconds": 4.340711085009389,
+    "pvs_null_window_searches": 169,
+    "pvs_researches": 3,
+    "lmr_researches": 14
+  },
+  "baseline": {
+    "depth": 4,
+    "repeats": 3,
+    "positions": [
+      {
+        "name": "start",
+        "move": "e2e3",
+        "score": 29,
+        "main_nodes": 1697,
+        "qnodes": 1270,
+        "nodes": 2967,
+        "elapsed_seconds": 0.7615019589429721,
+        "pvs_null_window_searches": 0,
+        "pvs_researches": 0,
+        "lmr_researches": 0
+      },
+      {
+        "name": "italian",
+        "move": "c4d5",
+        "score": -235,
+        "main_nodes": 3989,
+        "qnodes": 8389,
+        "nodes": 12378,
+        "elapsed_seconds": 5.176858291961253,
+        "pvs_null_window_searches": 0,
+        "pvs_researches": 0,
+        "lmr_researches": 0
+      },
+      {
+        "name": "qgd",
+        "move": "g1e2",
+        "score": 92,
+        "main_nodes": 2897,
+        "qnodes": 6182,
+        "nodes": 9079,
+        "elapsed_seconds": 4.040056625031866,
+        "pvs_null_window_searches": 0,
+        "pvs_researches": 0,
+        "lmr_researches": 0
+      },
+      {
+        "name": "sicilian",
+        "move": "e1e2",
+        "score": 280,
+        "main_nodes": 2656,
+        "qnodes": 4542,
+        "nodes": 7198,
+        "elapsed_seconds": 2.9430591670097783,
+        "pvs_null_window_searches": 0,
+        "pvs_researches": 0,
+        "lmr_researches": 0
+      }
+    ],
+    "total_nodes": 31622,
+    "total_main_nodes": 11239,
+    "total_qnodes": 20383,
+    "total_elapsed_seconds": 12.92147604294587,
+    "pvs_null_window_searches": 0,
+    "pvs_researches": 0,
+    "lmr_researches": 0
+  },
+  "artifacts": {
+    "current_source": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "current_source_sha256": "fa13a96428ea562087d55eb732476b18b9d5bd2869e9f1649626a97210969b94",
+    "baseline_source": "/private/tmp/chess_nnue_phase4.py",
+    "baseline_source_sha256": "14008eb6dc0117db2fe3a91ff58bdf21d4976473d6e885d7dad172f0ca3b551f",
+    "checkpoint": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf"
+  }
+}

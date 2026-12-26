@@ -1,0 +1,30 @@
+[
+  {
+    "name": "queen_trade_wins_rook",
+    "fen": "rnb2b1r/1pNqkppp/p3pn2/3p4/Q1PP4/8/PP2PPPP/R1B1KBNR w KQ - 1 7",
+    "best_moves": ["a4d7"],
+    "mirror": true,
+    "reason": "Recorded missed winning queen trade followed by the knight taking the rook."
+  },
+  {
+    "name": "queenless_king_defense",
+    "fen": "8/2p5/2P1r2p/1R5P/3b1pk1/PP6/3r1PP1/5RK1 w - - 3 38",
+    "avoid_moves": ["b5b7"],
+    "mirror": true,
+    "reason": "Avoid the recorded rook move that allowed a forced mating attack; the position is already losing."
+  },
+  {
+    "name": "avoid_losing_knight_exchange",
+    "fen": "1rbqr2k/p1p1b1p1/2p1P2p/3p1p2/2B5/PPN2Q2/2P2PPP/R4RK1 w - - 0 17",
+    "avoid_moves": ["c3d5"],
+    "mirror": true,
+    "reason": "Recorded capture worsened the position substantially; retain defensive alternatives."
+  },
+  {
+    "name": "back_rank_mate",
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "best_moves": ["d1d8"],
+    "mirror": true,
+    "reason": "Forced-mate control: king-danger changes must preserve immediate mates."
+  }
+]

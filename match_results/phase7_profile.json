@@ -1,0 +1,534 @@
+{
+  "current": {
+    "position": "sicilian",
+    "depth": 4,
+    "move": "e1e2",
+    "score": 266,
+    "nodes": 5671,
+    "profiled_seconds": 1.1013440819999998,
+    "wall_seconds": 1.1013732499995967,
+    "nnue_predict_cumulative_percent": 7.451477639119871,
+    "hotspots": [
+      {
+        "function": "best_move_id",
+        "file": "chess_nnue.py",
+        "line": 3787,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 3.7832e-05,
+        "cumulative_seconds": 1.101333541,
+        "cumulative_percent": 99.99904289675025
+      },
+      {
+        "function": "negamax",
+        "file": "chess_nnue.py",
+        "line": 3188,
+        "primitive_calls": 4,
+        "total_calls": 2174,
+        "own_seconds": 0.012146369,
+        "cumulative_seconds": 1.100588834,
+        "cumulative_percent": 99.93142488234666
+      },
+      {
+        "function": "quiescence",
+        "file": "chess_nnue.py",
+        "line": 3013,
+        "primitive_calls": 1669,
+        "total_calls": 3497,
+        "own_seconds": 0.009357549,
+        "cumulative_seconds": 0.810930082,
+        "cumulative_percent": 73.63094742629217
+      },
+      {
+        "function": "evaluate",
+        "file": "chess_nnue.py",
+        "line": 2764,
+        "primitive_calls": 3701,
+        "total_calls": 3701,
+        "own_seconds": 0.010867005,
+        "cumulative_seconds": 0.5165800260000001,
+        "cumulative_percent": 46.904508267925685
+      },
+      {
+        "function": "_evaluate_uncached",
+        "file": "chess_nnue.py",
+        "line": 2593,
+        "primitive_calls": 2871,
+        "total_calls": 2871,
+        "own_seconds": 0.071144382,
+        "cumulative_seconds": 0.41613855600000005,
+        "cumulative_percent": 37.784609079145184
+      },
+      {
+        "function": "_generate_legal_moves",
+        "file": "chess_nnue.py",
+        "line": 779,
+        "primitive_calls": 5052,
+        "total_calls": 5052,
+        "own_seconds": 0.026165077000000002,
+        "cumulative_seconds": 0.24855146400000003,
+        "cumulative_percent": 22.56801194669697
+      },
+      {
+        "function": "make_move",
+        "file": "chess_nnue.py",
+        "line": 644,
+        "primitive_calls": 33924,
+        "total_calls": 33924,
+        "own_seconds": 0.061113888000000005,
+        "cumulative_seconds": 0.225353975,
+        "cumulative_percent": 20.461722969516085
+      },
+      {
+        "function": "order_moves",
+        "file": "chess_nnue.py",
+        "line": 3006,
+        "primitive_calls": 1778,
+        "total_calls": 1778,
+        "own_seconds": 0.000461332,
+        "cumulative_seconds": 0.20643422800000003,
+        "cumulative_percent": 18.743845032074187
+      },
+      {
+        "function": "<built-in method builtins.sorted>",
+        "file": "~",
+        "line": 0,
+        "primitive_calls": 1778,
+        "total_calls": 1778,
+        "own_seconds": 0.002348039,
+        "cumulative_seconds": 0.20597289600000002,
+        "cumulative_percent": 18.701956942099415
+      },
+      {
+        "function": "<lambda>",
+        "file": "chess_nnue.py",
+        "line": 3008,
+        "primitive_calls": 17978,
+        "total_calls": 17978,
+        "own_seconds": 0.0028030560000000004,
+        "cumulative_seconds": 0.20362485700000002,
+        "cumulative_percent": 18.48875935577053
+      },
+      {
+        "function": "move_score",
+        "file": "chess_nnue.py",
+        "line": 2962,
+        "primitive_calls": 17978,
+        "total_calls": 17978,
+        "own_seconds": 0.009642088,
+        "cumulative_seconds": 0.20082180100000002,
+        "cumulative_percent": 18.23424706975454
+      },
+      {
+        "function": "see_capture",
+        "file": "chess_nnue.py",
+        "line": 2897,
+        "primitive_calls": 4263,
+        "total_calls": 4263,
+        "own_seconds": 0.003065983,
+        "cumulative_seconds": 0.184683906,
+        "cumulative_percent": 16.768956134455355
+      },
+      {
+        "function": "see",
+        "file": "chess_nnue.py",
+        "line": 2836,
+        "primitive_calls": 3183,
+        "total_calls": 3183,
+        "own_seconds": 0.0070602370000000005,
+        "cumulative_seconds": 0.18039449600000002,
+        "cumulative_percent": 16.379485661956828
+      },
+      {
+        "function": "_least_attacker",
+        "file": "chess_nnue.py",
+        "line": 2812,
+        "primitive_calls": 5430,
+        "total_calls": 5430,
+        "own_seconds": 0.052204442000000004,
+        "cumulative_seconds": 0.16354373400000002,
+        "cumulative_percent": 14.849467725200894
+      },
+      {
+        "function": "legal_moves",
+        "file": "chess_nnue.py",
+        "line": 803,
+        "primitive_calls": 669,
+        "total_calls": 669,
+        "own_seconds": 0.00016161500000000002,
+        "cumulative_seconds": 0.158255367,
+        "cumulative_percent": 14.369293809852245
+      },
+      {
+        "function": "build_attack_map",
+        "file": "chess_nnue.py",
+        "line": 2399,
+        "primitive_calls": 5742,
+        "total_calls": 5742,
+        "own_seconds": 0.059970552,
+        "cumulative_seconds": 0.15142650300000002,
+        "cumulative_percent": 13.749245624039231
+      },
+      {
+        "function": "raw_moves",
+        "file": "chess_nnue.py",
+        "line": 448,
+        "primitive_calls": 101849,
+        "total_calls": 101849,
+        "own_seconds": 0.071453495,
+        "cumulative_seconds": 0.12894613200000002,
+        "cumulative_percent": 11.708069631230837
+      },
+      {
+        "function": "is_in_check",
+        "file": "chess_nnue.py",
+        "line": 625,
+        "primitive_calls": 46619,
+        "total_calls": 46619,
+        "own_seconds": 0.012689934,
+        "cumulative_seconds": 0.118532486,
+        "cumulative_percent": 10.762529888456788
+      },
+      {
+        "function": "king_safety",
+        "file": "chess_nnue.py",
+        "line": 2473,
+        "primitive_calls": 5742,
+        "total_calls": 5742,
+        "own_seconds": 0.020109166,
+        "cumulative_seconds": 0.08583520500000001,
+        "cumulative_percent": 7.79367741679117
+      },
+      {
+        "function": "predict",
+        "file": "chess_nnue.py",
+        "line": 1675,
+        "primitive_calls": 3701,
+        "total_calls": 3701,
+        "own_seconds": 0.0018853370000000002,
+        "cumulative_seconds": 0.08206640800000001,
+        "cumulative_percent": 7.451477639119871
+      },
+      {
+        "function": "_predict_value",
+        "file": "chess_nnue.py",
+        "line": 1664,
+        "primitive_calls": 3701,
+        "total_calls": 3701,
+        "own_seconds": 0.022835129000000003,
+        "cumulative_seconds": 0.07913702900000001,
+        "cumulative_percent": 7.185495458993171
+      },
+      {
+        "function": "_piece_activity",
+        "file": "chess_nnue.py",
+        "line": 551,
+        "primitive_calls": 82667,
+        "total_calls": 82667,
+        "own_seconds": 0.058652057,
+        "cumulative_seconds": 0.07831297200000001,
+        "cumulative_percent": 7.110672611758767
+      },
+      {
+        "function": "tactical_score",
+        "file": "chess_nnue.py",
+        "line": 2424,
+        "primitive_calls": 5742,
+        "total_calls": 5742,
+        "own_seconds": 0.045805197000000006,
+        "cumulative_seconds": 0.06544105700000001,
+        "cumulative_percent": 5.941926603097689
+      },
+      {
+        "function": "square_attacked_by",
+        "file": "chess_nnue.py",
+        "line": 195,
+        "primitive_calls": 46619,
+        "total_calls": 46619,
+        "own_seconds": 0.06424162900000001,
+        "cumulative_seconds": 0.06424162900000001,
+        "cumulative_percent": 5.833020765257993
+      },
+      {
+        "function": "_push_position",
+        "file": "chess_nnue.py",
+        "line": 939,
+        "primitive_calls": 26880,
+        "total_calls": 26880,
+        "own_seconds": 0.014731761000000001,
+        "cumulative_seconds": 0.063109424,
+        "cumulative_percent": 5.730218651140853
+      }
+    ]
+  },
+  "baseline": {
+    "position": "sicilian",
+    "depth": 4,
+    "move": "e1e2",
+    "score": 266,
+    "nodes": 5671,
+    "profiled_seconds": 1.3010372080000001,
+    "wall_seconds": 1.3010894170001848,
+    "nnue_predict_cumulative_percent": 6.562485721007912,
+    "hotspots": [
+      {
+        "function": "best_move_id",
+        "file": "chess_nnue.py",
+        "line": 3548,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 3.7210000000000005e-05,
+        "cumulative_seconds": 1.3010196250000001,
+        "cumulative_percent": 99.9986485398041
+      },
+      {
+        "function": "negamax",
+        "file": "chess_nnue.py",
+        "line": 2964,
+        "primitive_calls": 4,
+        "total_calls": 2174,
+        "own_seconds": 0.012728696000000001,
+        "cumulative_seconds": 1.300359041,
+        "cumulative_percent": 99.94787489582696
+      },
+      {
+        "function": "quiescence",
+        "file": "chess_nnue.py",
+        "line": 2790,
+        "primitive_calls": 1669,
+        "total_calls": 3497,
+        "own_seconds": 0.016910943,
+        "cumulative_seconds": 0.9503958060000001,
+        "cumulative_percent": 73.04908730942306
+      },
+      {
+        "function": "evaluate",
+        "file": "chess_nnue.py",
+        "line": 2439,
+        "primitive_calls": 3701,
+        "total_calls": 3701,
+        "own_seconds": 0.096606049,
+        "cumulative_seconds": 0.633670287,
+        "cumulative_percent": 48.70500882708037
+      },
+      {
+        "function": "_generate_legal_moves",
+        "file": "chess_nnue.py",
+        "line": 773,
+        "primitive_calls": 5052,
+        "total_calls": 5052,
+        "own_seconds": 0.026846716000000003,
+        "cumulative_seconds": 0.254496373,
+        "cumulative_percent": 19.56103725820576
+      },
+      {
+        "function": "see_capture",
+        "file": "chess_nnue.py",
+        "line": 2680,
+        "primitive_calls": 4263,
+        "total_calls": 4263,
+        "own_seconds": 0.0035354680000000004,
+        "cumulative_seconds": 0.251126324,
+        "cumulative_percent": 19.302009385730035
+      },
+      {
+        "function": "see",
+        "file": "chess_nnue.py",
+        "line": 2619,
+        "primitive_calls": 4263,
+        "total_calls": 4263,
+        "own_seconds": 0.009602635,
+        "cumulative_seconds": 0.24587638,
+        "cumulative_percent": 18.89848948885711
+      },
+      {
+        "function": "make_move",
+        "file": "chess_nnue.py",
+        "line": 638,
+        "primitive_calls": 33924,
+        "total_calls": 33924,
+        "own_seconds": 0.06276817600000001,
+        "cumulative_seconds": 0.23070346000000003,
+        "cumulative_percent": 17.732272265652224
+      },
+      {
+        "function": "_least_attacker",
+        "file": "chess_nnue.py",
+        "line": 2595,
+        "primitive_calls": 7256,
+        "total_calls": 7256,
+        "own_seconds": 0.07084963300000001,
+        "cumulative_seconds": 0.22182499500000002,
+        "cumulative_percent": 17.049857885386473
+      },
+      {
+        "function": "order_moves",
+        "file": "chess_nnue.py",
+        "line": 2784,
+        "primitive_calls": 1778,
+        "total_calls": 1778,
+        "own_seconds": 0.00048002600000000004,
+        "cumulative_seconds": 0.21070094800000003,
+        "cumulative_percent": 16.19484413700181
+      },
+      {
+        "function": "<built-in method builtins.sorted>",
+        "file": "~",
+        "line": 0,
+        "primitive_calls": 1778,
+        "total_calls": 1778,
+        "own_seconds": 0.002478942,
+        "cumulative_seconds": 0.210220922,
+        "cumulative_percent": 16.157948497349967
+      },
+      {
+        "function": "<lambda>",
+        "file": "chess_nnue.py",
+        "line": 2786,
+        "primitive_calls": 17978,
+        "total_calls": 17978,
+        "own_seconds": 0.0028577840000000004,
+        "cumulative_seconds": 0.20774198000000002,
+        "cumulative_percent": 15.967412670645158
+      },
+      {
+        "function": "move_score",
+        "file": "chess_nnue.py",
+        "line": 2740,
+        "primitive_calls": 17978,
+        "total_calls": 17978,
+        "own_seconds": 0.010071865000000001,
+        "cumulative_seconds": 0.20488419600000002,
+        "cumulative_percent": 15.747758383863221
+      },
+      {
+        "function": "build_attack_map",
+        "file": "chess_nnue.py",
+        "line": 2249,
+        "primitive_calls": 7402,
+        "total_calls": 7402,
+        "own_seconds": 0.078141633,
+        "cumulative_seconds": 0.196407561,
+        "cumulative_percent": 15.096229361643283
+      },
+      {
+        "function": "legal_moves",
+        "file": "chess_nnue.py",
+        "line": 797,
+        "primitive_calls": 669,
+        "total_calls": 669,
+        "own_seconds": 0.00017529200000000002,
+        "cumulative_seconds": 0.162139372,
+        "cumulative_percent": 12.462316296798791
+      },
+      {
+        "function": "raw_moves",
+        "file": "chess_nnue.py",
+        "line": 442,
+        "primitive_calls": 125952,
+        "total_calls": 125952,
+        "own_seconds": 0.08858946200000001,
+        "cumulative_seconds": 0.159981382,
+        "cumulative_percent": 12.296449403313297
+      },
+      {
+        "function": "is_in_check",
+        "file": "chess_nnue.py",
+        "line": 619,
+        "primitive_calls": 47835,
+        "total_calls": 47835,
+        "own_seconds": 0.013601973000000002,
+        "cumulative_seconds": 0.123795837,
+        "cumulative_percent": 9.515164995957594
+      },
+      {
+        "function": "king_safety",
+        "file": "chess_nnue.py",
+        "line": 2323,
+        "primitive_calls": 7402,
+        "total_calls": 7402,
+        "own_seconds": 0.027363743000000003,
+        "cumulative_seconds": 0.114263473,
+        "cumulative_percent": 8.782490792530815
+      },
+      {
+        "function": "_piece_activity",
+        "file": "chess_nnue.py",
+        "line": 545,
+        "primitive_calls": 106384,
+        "total_calls": 106384,
+        "own_seconds": 0.076017399,
+        "cumulative_seconds": 0.101178055,
+        "cumulative_percent": 7.776722631594407
+      },
+      {
+        "function": "tactical_score",
+        "file": "chess_nnue.py",
+        "line": 2274,
+        "primitive_calls": 7402,
+        "total_calls": 7402,
+        "own_seconds": 0.05979316900000001,
+        "cumulative_seconds": 0.08548076,
+        "cumulative_percent": 6.570201026871785
+      },
+      {
+        "function": "predict",
+        "file": "chess_nnue.py",
+        "line": 1619,
+        "primitive_calls": 3701,
+        "total_calls": 3701,
+        "own_seconds": 0.001785576,
+        "cumulative_seconds": 0.085380381,
+        "cumulative_percent": 6.562485721007912
+      },
+      {
+        "function": "_predict_value",
+        "file": "chess_nnue.py",
+        "line": 1608,
+        "primitive_calls": 3701,
+        "total_calls": 3701,
+        "own_seconds": 0.023995291000000002,
+        "cumulative_seconds": 0.08359480500000001,
+        "cumulative_percent": 6.425243220253851
+      },
+      {
+        "function": "square_attacked_by",
+        "file": "chess_nnue.py",
+        "line": 189,
+        "primitive_calls": 47835,
+        "total_calls": 47835,
+        "own_seconds": 0.066972801,
+        "cumulative_seconds": 0.066972801,
+        "cumulative_percent": 5.147646861149569
+      },
+      {
+        "function": "find_king",
+        "file": "chess_nnue.py",
+        "line": 291,
+        "primitive_calls": 69590,
+        "total_calls": 69590,
+        "own_seconds": 0.06494973300000001,
+        "cumulative_seconds": 0.06494973300000001,
+        "cumulative_percent": 4.992150309047887
+      },
+      {
+        "function": "_push_position",
+        "file": "chess_nnue.py",
+        "line": 933,
+        "primitive_calls": 26880,
+        "total_calls": 26880,
+        "own_seconds": 0.014737133000000001,
+        "cumulative_seconds": 0.064870385,
+        "cumulative_percent": 4.986051482702869
+      }
+    ]
+  },
+  "artifacts": {
+    "current_source": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "current_source_sha256": "ce4277be9aea3d132f2ab461663404b5fa2997474bacac5fe73e3b8da1be5ffa",
+    "baseline_source": "/Users/joewu/Documents/Python project/Python chess/baselines/phase7-pre/chess_nnue.py",
+    "baseline_source_sha256": "db583165a2e28e6359dd88edf893c8bf63b6dd183f1c3cca52d48c33f2725f9c",
+    "checkpoint": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "checkpoint_sha256": "eed6b1bbd1ff41ce96c768ee2bd7b585b6c39b7ff66d1317fd43ceb1c085d188"
+  }
+}

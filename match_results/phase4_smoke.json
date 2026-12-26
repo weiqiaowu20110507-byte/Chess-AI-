@@ -1,0 +1,128 @@
+{
+  "artifacts": {
+    "baseline_checkpoint": "/Users/joewu/Documents/Python project/Python chess/baselines/phase1/chess_nnue_weights.pt",
+    "baseline_checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf",
+    "candidate_checkpoint": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "candidate_checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf",
+    "replay": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_replay.pkl",
+    "replay_sha256": "837370345dc3c34590cbf4b548517527fc3bd98dc8f4d8b99786824dd12fea33"
+  },
+  "configuration": {
+    "blend_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "max_validation_positions": 4096,
+    "outcome_weight": 0.75,
+    "split_seed": 20260909,
+    "validation_fraction": 0.15
+  },
+  "created_utc": "2026-09-11T06:26:29.985013+00:00",
+  "decision": {
+    "baseline_best_validation_blend": null,
+    "baseline_tested_validation_mse": null,
+    "candidate_best_validation_blend": null,
+    "candidate_tested_validation_mse": null,
+    "decision": "retain_baseline",
+    "reasons": [
+      "validation has 0 positions; 1000 required",
+      "validation lacks classical targets needed for blend comparison",
+      "match has 0 completed pairs; 50 required",
+      "paired 95% score interval does not exclude 50%"
+    ],
+    "recommended_eval_blend": null,
+    "relative_validation_mse_gain": null,
+    "requirements": {
+      "minimum_completed_pairs": 50,
+      "minimum_relative_mse_gain": 0.005,
+      "minimum_validation_positions": 1000,
+      "paired_score_95ci_lower_bound_above": 0.5
+    }
+  },
+  "environment": {
+    "argv": [
+      "phase4_experiment.py",
+      "--match-report",
+      "match_results/phase4_match_smoke.json",
+      "--output",
+      "match_results/phase4_smoke.json"
+    ],
+    "engine_source_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "engine_source_sha256": "14008eb6dc0117db2fe3a91ff58bdf21d4976473d6e885d7dad172f0ca3b551f",
+    "harness_path": "/Users/joewu/Documents/Python project/Python chess/phase4_experiment.py",
+    "harness_sha256": "82fb5f6a814441a3051252460c4b0ad5cefb86c420e56b10db27c8f33889ac18",
+    "numpy": "2.4.6",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "torch": "2.12.0"
+  },
+  "match": {
+    "baseline_checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf",
+    "candidate_checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf",
+    "candidate_losses": 0,
+    "candidate_score": null,
+    "candidate_score_95ci_paired": null,
+    "candidate_wins": 0,
+    "completed_pairs": 0,
+    "draws": 0,
+    "elo_estimate": null,
+    "invalid_games": 0,
+    "likelihood_of_superiority": 0.5,
+    "path": "/Users/joewu/Documents/Python project/Python chess/match_results/phase4_match_smoke.json",
+    "sha256": "6c2f60dcb2d6a59c29a62c758f067fb0bad8be7eeb48d2435ac0d3d2e3d04e72",
+    "test_kind": "smoke",
+    "unfinished_games": 4
+  },
+  "schema_version": 1,
+  "validation": {
+    "baseline": {
+      "best_blend": null,
+      "blend_candidates": [],
+      "current_blend": 0.438,
+      "current_blend_metrics": null,
+      "evaluated_validation_positions": 0,
+      "excluded_positions": 0,
+      "legacy_train_positions": 8574,
+      "neural": {
+        "bias": null,
+        "correlation": null,
+        "mae": null,
+        "mse": null,
+        "positions": 0
+      },
+      "outcome_weight": 0.75,
+      "split_seed": 20260909,
+      "train_games": 0,
+      "train_positions": 8574,
+      "validation_fraction": 0.15,
+      "validation_games": 0,
+      "validation_positions": 0
+    },
+    "candidate": {
+      "best_blend": null,
+      "blend_candidates": [],
+      "current_blend": 0.438,
+      "current_blend_metrics": null,
+      "evaluated_validation_positions": 0,
+      "excluded_positions": 0,
+      "legacy_train_positions": 8574,
+      "neural": {
+        "bias": null,
+        "correlation": null,
+        "mae": null,
+        "mse": null,
+        "positions": 0
+      },
+      "outcome_weight": 0.75,
+      "split_seed": 20260909,
+      "train_games": 0,
+      "train_positions": 8574,
+      "validation_fraction": 0.15,
+      "validation_games": 0,
+      "validation_positions": 0
+    }
+  }
+}

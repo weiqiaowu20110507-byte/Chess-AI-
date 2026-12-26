@@ -1,0 +1,6 @@
+NNUE start (games_trained=20) — FULL run, 4 worker(s)
+round 1: distilled 2639 | match NNUE 22-15-3 z=1.15 (games_trained=80) | 604s
+round 2: distilled 2681 | match NNUE 29-8-3 z=3.45 (games_trained=140) | 603s
+
+*** NNUE surpassed the old engine — teacher distillation STOPPED. ***
+Grow it from here by self-play:  python3 chess_nnue.py --train

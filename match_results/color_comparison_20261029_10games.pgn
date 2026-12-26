@@ -1,0 +1,129 @@
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "1"]
+[White "Current engine"]
+[Black "Previous engine"]
+[Result "1-0"]
+[Opening "Slav"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nbd2 Ne4 5. a3 Nxf2 6. Kxf2 f5 7. Ke1 h5 8. Ne5 Nd7 9. Nxd7 Qxd7 10. Qb3 h4 11. a4 Qc7 12. cxd5 Qb6 13. Qxb6 axb6 14. Nc4 b5 15. Nb6 Rxa4 16. Nxa4 bxa4 17. dxc6 bxc6 18. Kf2 a3 19. b4 h3 20. Rxa3 Bb7 21. Ra7 Bc8 22. Ra8 Kd7 23. Bf4 hxg2 24. Bxg2 Bb7 25. Rb8 Bc8 26. Bxc6+ Kxc6 27. Rxc8+ Kd7 28. Rhc1 Ke6 29. Rb8 Kf7 30. d5 Rh4 31. Be5 Rxb4 32. Rxb4 g6 33. Rb7 Bg7 34. Bxg7 Kxg7 35. Rxe7+ Kf6 36. Rcc7 Kg5 37. Rg7 Kf6 38. Rge7 Kg5 39. Ke3 f4+ 40. Kd3 Kf5 41. Rf7+ Ke5 42. Kc4 g5 43. Rce7+ Kd6 44. Re6# 1-0
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "2"]
+[White "Previous engine"]
+[Black "Current engine"]
+[Result "1-0"]
+[Opening "Slav"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Ne5 Ne4 5. f4 f6 6. Nd2 fxe5 7. dxe5 Qb6 8. Nxe4 dxe4 9. h4 Be6 10. h5 Kf7 11. Qa4 Nd7 12. h6 Nc5 13. Qc2 Qb4+ 14. Bd2 Qxc4 15. Qxc4 Bxc4 16. Be3 Ne6 17. f5 Rd8 18. fxe6+ Bxe6 19. Rh4 gxh6 20. Bxa7 Bg7 21. Rf4+ Ke8 22. Bb6 Ra8 23. Bd4 Bd5 24. Rf5 Be6 25. Rf6 c5 26. Bc3 Bxf6 27. exf6 exf6 28. Bxf6 Rf8 29. Bh4 Rf4 30. Bf2 Rxa2 31. Rxa2 Bxa2 32. Be3 Rg4 33. Bxc5 Kf7 34. Be3 Bd5 35. Kf2 Rg6 36. b4 Rf6+ 37. Ke1 b5 38. g3 Rg6 39. Kf2 Kg7 40. Bh3 Kf8 41. Bc5+ Kf7 42. Be3 Kf8 43. Bc5+ Kf7 44. Bd4 e3+ 45. Bxe3 Rf6+ 46. Bf4 Kf8 47. Bd7 Kg7 48. Bxb5 Kf8 49. Bd3 Rf7 50. Ke3 Re7+ 51. Kf2 Rf7 52. e4 Rxf4+ 53. gxf4 Ba8 54. f5 Kf7 55. Ke1 Kf6 56. Kd2 Ke5 57. Ke3 Bc6 58. f6 Kxf6 59. Kf4 Ke6 60. e5 Bb7 61. b5 Kf7 62. Bxh7 Kf8 63. Bd3 Bd5 64. Bf5 h5 65. e6 Ke7 66. b6 h4 67. Ke5 Bc6 68. Kf4 Kf6 69. Kg4 Bd5 70. Kxh4 Kxf5 71. e7 Bc6 72. b7 Bxb7 73. e8=Q Bd5 74. Qd7+ Ke5 75. Kg3 Be4 76. Kf2 Bf5 77. Qe7+ Kd5 78. Ke3 Be6 79. Kf4 Bh3 80. Qe4+ Kc5 81. Qe7+ Kc4 82. Qe4+ Kc3 83. Qd5 Bf1 84. Qe5+ Kc4 85. Ke3 Kb4 86. Qd6+ Ka5 87. Qd8+ Kb5 88. Qd7+ Ka5 89. Qe6 Bg2 90. Qf5+ Kb4 91. Qf4+ Kc5 92. Qd4+ Kc6 93. Qf6+ Kd5 94. Qf7+ Kc5 95. Qf8+ Kb5 96. Qf5+ Kc4 97. Qc8+ Kb5 98. Qf5+ Kc4 99. Qc2+ Kb4 100. Qxg2 Kc5 101. Qg5+ Kc4 102. Qf4+ Kb3 103. Kd2 Ka2 104. Qb8 Ka3 105. Kc3 Ka2 106. Qb2# 1-0
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "3"]
+[White "Current engine"]
+[Black "Previous engine"]
+[Result "1-0"]
+[Opening "Scotch"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 d5 5. Nxc6 bxc6 6. e5 d4 7. c3 Ne7 8. cxd4 c5 9. Be3 cxd4 10. Bxd4 f6 11. exf6 gxf6 12. Qa4+ Bd7 13. Qa6 Nc6 14. Qe2+ Ne7 15. Bxf6 Bg7 16. Bxg7 Kf7 17. Bxh8 Qxh8 18. Qh5+ Ng6 19. Bc4+ Ke8 20. O-O Qxb2 21. Re1+ Kd8 22. Qg5+ Ne7 23. Qxe7+ Kc8 24. Ba6+ Kb8 25. Qd8+ Bc8 26. Qxc8# 1-0
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "4"]
+[White "Previous engine"]
+[Black "Current engine"]
+[Result "0-1"]
+[Opening "Scotch"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 d5 5. Nxc6 bxc6 6. e5 Ne7 7. Bg5 h6 8. Bxe7 Qxe7 9. Qd4 Qg5 10. Nd2 Kd7 11. O-O-O a6 12. e6+ fxe6 13. c3 e5 14. Qa4 Qf4 15. Qxf4 exf4 16. Bd3 Bc5 17. Nb3 Bxf2 18. Rd2 Be3 19. Bf5+ Kd6 20. Bxc8 Bxd2+ 21. Kxd2 Raxc8 22. Nc5 Kxc5 23. b3 Kd6 24. Rd1 f3 25. gxf3 Kd7 26. a4 Rcf8 27. Rg1 g5 28. Rf1 Rf4 29. h3 Rhf8 30. Ke3 a5 31. Ke2 Re8+ 32. Kd2 Re5 33. b4 axb4 34. cxb4 Rxb4 35. f4 Rf5 36. Rc1 Rfxf4 37. a5 Rbd4+ 38. Kc3 Rc4+ 39. Kd2 Rxc1 40. Kxc1 Rf3 41. a6 Rxh3 42. a7 Ra3 43. Kb2 Rxa7 44. Kc3 Ra3+ 45. Kd4 Ra4+ 46. Ke5 Rc4 47. Kf6 Rd4 48. Kf5 Rf4+ 49. Kg6 Rh4 50. Kf6 Rh2 51. Kf5 Re2 52. Kg4 Rf2 53. Kg3 Rf4 54. Kg2 h5 55. Kg3 h4+ 56. Kh3 d4 57. Kg2 d3 58. Kg1 d2 59. Kh2 d1=Q 60. Kg2 Qf1+ 61. Kh2 Rf2# 0-1
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "5"]
+[White "Current engine"]
+[Black "Previous engine"]
+[Result "1-0"]
+[Opening "Italian"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Bxf7+ Kxf7 5. d3 Bb4+ 6. c3 Ke8 7. cxb4 d5 8. exd5 Qxd5 9. Nc3 Qd8 10. b5 Nd4 11. Nxe5 h5 12. O-O Bg4 13. Nxg4 Nf3+ 14. Qxf3 hxg4 15. Qe2+ Qe7 16. Qxe7+ Kxe7 17. Re1+ Kf7 18. Bf4 Kg6 19. Re7 Rhd8 20. Rd1 Kh7 21. Rxc7 Rd7 22. Rxd7 Nxd7 23. d4 Nf6 24. b3 Re8 25. Rc1 Kg8 26. Be5 Re7 27. Re1 Re8 28. a3 Rd8 29. b6 a6 30. Bxf6 gxf6 31. Na4 Rxd4 32. f3 gxf3 33. Nc5 fxg2 34. Re7 Rd1+ 35. Kxg2 Rd2+ 36. Kg3 Rc2 37. Ne4 Rc6 38. Rxb7 f5 39. Nf2 Rg6+ 40. Kf4 Rg2 41. Ke3 f4+ 42. Kf3 Rxh2 43. Ng4 Rh4 44. Kxf4 Kh8 45. Kg3 Rh5 46. Nf6 Rh6 47. Nd5 Rd6 48. Nb4 a5 49. Rb8+ Kg7 50. b7 Rg6+ 51. Kf2 Rf6+ 52. Ke1 Re6+ 53. Kf1 Rf6+ 54. Ke1 Re6+ 55. Kf1 Rf6+ 56. Kg1 Rg6+ 57. Kf2 Rf6+ 58. Ke3 Rb6 59. Nc2 Rxb3+ 60. Kf4 Kf7 61. Rh8 Rb2 62. Nd4 Kg6 63. Rg8+ Kf7 64. b8=Q Rxb8 65. Rxb8 Kg7 66. Ke5 Kh7 67. Ra8 Kh6 68. Rxa5 Kg6 69. Ra8 Kf7 70. Ra7+ Kg6 71. Ra8 Kg7 72. Ra7+ Kg6 73. Ne6 Kh5 74. Rh7+ Kg4 75. Nd4 Kg3 76. Rf7 Kg2 77. Rc7 Kf2 78. Rc3 Kf1 79. Rc2 Ke1 80. Rb2 Kd1 81. Re2 Kc1 82. Rc2+ Kd1 83. Re2 Kc1 84. a4 Kd1 85. Rc2 Ke1 86. a5 Kd1 87. a6 Ke1 88. Re2+ Kf1 89. a7 Kg1 90. a8=Q Kf1 91. Qa1# 1-0
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "6"]
+[White "Previous engine"]
+[Black "Current engine"]
+[Result "1-0"]
+[Opening "Italian"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Bxf7+ Kxf7 5. Nxe5+ Nxe5 6. d4 Kg8 7. dxe5 d6 8. exf6 Qxf6 9. Qd5+ Be6 10. Qxb7 Qd8 11. f4 a6 12. f5 Rb8 13. Qc6 Qf6 14. h3 Rb6 15. Qc3 Qxc3+ 16. Nxc3 Bc4 17. Kd2 Rc6 18. b3 h6 19. bxc4 Kh7 20. Rb1 Be7 21. Kd3 Bf6 22. Nd5 Rg8 23. Bxh6 Rxc4 24. Be3 c6 25. Kxc4 cxd5+ 26. exd5 g6 27. fxg6+ Rxg6 28. Kd3 Rxg2 29. Rhf1 Be5 30. Rb7+ Kg6 31. Bf4 Bxf4 32. Rxf4 a5 33. Rbf7 Rh2 34. R4f6+ Kg5 35. Rf5+ Kg6 36. R5f6+ Kg5 37. h4+ Rxh4 38. Rf5+ Kg6 39. R5f6+ Kg5 40. a3 Rh3+ 41. Kd4 Rh4+ 42. Ke3 Rh3+ 43. Kd4 Rh4+ 44. Ke3 Rh3+ 45. Ke2 Rxa3 46. Rxd6 Rc3 47. Kd2 Rh3 48. c4 Kh4 49. Ra6 Kg5 50. Ke2 a4 51. Re6 Rb3 52. Rg7+ Kf4 53. Rf7+ Kg5 54. Ref6 a3 55. Ra6 Rb2+ 56. Ke3 a2 57. Kd3 Rb3+ 58. Ke4 a1=Q 59. Rxa1 Rb2 60. Rg1+ Kh6 61. Kd3 Ra2 62. Rg8 Ra1 63. Ke4 Rb1 64. Kd4 Rb2 65. Kd3 Rb3+ 66. Kd4 Rh3 67. c5 Rh4+ 68. Kd3 Rh3+ 69. Ke4 Rh2 70. c6 Re2+ 71. Kf3 Re8 72. Rxe8 Kg6 73. Ree7 Kg5 74. Rh7 Kf5 75. c7 Kg6 76. c8=Q Kg5 77. Reg7+ Kf6 78. Qe6# 1-0
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "7"]
+[White "Current engine"]
+[Black "Previous engine"]
+[Result "0-1"]
+[Opening "Caro-Kann"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. a4 Qb6 6. a5 Qc7 7. Ng3 Ngf6 8. N1e2 Nd5 9. Nc3 Nxc3 10. bxc3 h5 11. Nxh5 Ne5 12. Nf6+ exf6 13. dxe5 Qxe5+ 14. Qe2 Qxe2+ 15. Bxe2 f5 16. Bf3 a6 17. O-O Bd6 18. Re1+ Be6 19. Bf4 Bxf4 20. g3 O-O 21. gxf4 Rad8 22. Rxe6 fxe6 23. Rb1 Rd7 24. c4 Kf7 25. Kg2 Rh8 26. Rd1 Rxd1 27. Bxd1 Rh4 28. Be2 Rxf4 29. Bh5+ Kg8 30. Kg1 Rd4 31. c5 Re4 32. h4 Rc4 33. Be2 Rxc2 34. Bf3 f4 35. Bg4 Kf7 36. Kg2 Rc1 37. Bh5+ g6 38. Bg4 Rxc5 39. Kf3 Rc4 40. h5 gxh5 41. Bxh5+ Kf6 42. Bg4 Kf7 43. Bh5+ Ke7 44. Kg2 Kd6 45. Bg4 Rc2 46. Bd1 Rd2 47. Bg4 e5 48. Kf3 Rd3+ 49. Ke4 Rd4+ 50. Kf5 f3 51. Bh5 c5 52. Bf7 Rf4+ 53. Kg6 Rd4 54. Kf5 Rh4 55. Kf6 Rh2 56. Kf5 Rh4 57. Bb3 Rf4+ 58. Kg6 Rd4 59. Kf5 Rd3 60. Bc2 Rd2 61. Be4 Rxf2 62. Kg4 Rb2 63. Bxf3 Rb4+ 64. Kh3 b6 65. axb6 Rxb6 66. Kh4 Rb4+ 67. Bg4 e4 68. Bh5 Kd5 69. Bf7+ Ke5 70. Kh3 Kf6 71. Bg8 Ke5 72. Kg2 Rb2+ 73. Kg1 Rb4 74. Bh7 Rb2 75. Bg8 Rd2 76. Bf7 e3 77. Bh5 e2 78. Kf2 e1=Q+ 79. Kxe1 Rh2 80. Be2 a5 81. Kd2 Ke4 82. Kd1 Kd5 83. Bf3+ Kc4 84. Be2+ Kd4 85. Bf3 a4 86. Ke1 a3 87. Kf1 a2 88. Kg1 Rb2 89. Bg2 a1=Q+ 90. Kh2 Qf1 91. Kh3 Rxg2 92. Kh4 Qh1# 0-1
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "8"]
+[White "Previous engine"]
+[Black "Current engine"]
+[Result "1/2-1/2"]
+[Opening "Caro-Kann"]
+[TimeControl "0.25 seconds per move"]
+[Termination "threefold_repetition"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. d5 Qa5+ 6. Bd2 Qxd5 7. Ng3 a5 8. N1e2 Ngf6 9. h4 Ne4 10. Nxe4 Qxe4 11. h5 Qd5 12. f4 c5 13. c4 Qd3 14. Bc3 Qxc4 15. h6 e5 16. Rh5 Qxc3+ 17. Nxc3 exf4 18. Qe2+ Kd8 19. hxg7 Bxg7 20. Nd5 Re8 21. Rb1 Rxe2+ 22. Kxe2 Nf8 23. Nf6 Bxf6 24. Rxc5 Ke8 25. Kd3 h6 26. b3 Ne6 27. Rd5 Bd7 28. Kd2 Bg7 29. Rc1 b6 30. Rd1 Rc8 31. Rxd7 f3 32. Rd5 Bc3+ 33. Ke3 Rc5 34. Rxc5 Nxc5 35. Kxf3 f5 36. Bc4 Be5 37. Bb5+ Kf7 38. a3 Kg7 39. Rd5 Ba1 40. Bc4 Bb2 41. Rxf5 Bxa3 42. Rxc5 Bxc5 43. Kf4 Bd6+ 44. Ke4 Kg6 45. Bd3 Kg5 46. Kd5 Bb4 47. Kd4 h5 48. Ke4 Bc5 49. Ke5 Bb4 50. Ke4 h4 51. Ke5 Bc3+ 52. Ke4 Bb4 53. Kd5 Bc5 54. Ke5 Be3 55. Ke6 Bd2 56. Ke5 Bb4 57. Ke4 Bc5 58. Ke5 Bf8 59. Ke4 Ba3 60. Ke5 Bc5 61. Ke4 b5 62. Kd5 Bf8 63. Ke6 Bc5 64. Bxb5 Ba3 65. Bd3 Bb4 66. Bf5 Ba3 67. Be4 Bb4 68. Bd3 Ba3 69. Bc2 Bb4 70. Bf5 Bc3 71. Bc2 Bb4 72. Bh7 Ba3 73. Bf5 Bc5 74. Bb1 Bb4 75. Be4 Ba3 76. Bd5 Bc5 77. Be4 Bb4 78. Bc2 Ba3 79. Bb1 Bb4 80. Bc2 Ba3 81. Bh7 Bb4 82. Be4 Ba3 83. Bh7 Bb4 84. Bb1 Ba3 85. Kd5 Kf6 86. Bc2 Bb2 87. Bd3 Bc3 88. Ke4 Kg5 89. Kd5 Kf6 90. Bc2 Kg5 91. Be4 Bb4 92. Bd3 Kf6 93. Be2 Ba3 94. Bd3 Bb4 95. Be2 Ba3 96. Bd3 Bb4 1/2-1/2
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "9"]
+[White "Current engine"]
+[Black "Previous engine"]
+[Result "0-1"]
+[Opening "Reti"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. Nf3 d5 2. c4 e6 3. g3 Nf6 4. Bg2 Nbd7 5. O-O Ne4 6. d3 f5 7. dxe4 fxe4 8. Nd4 Nf6 9. Be3 e5 10. cxd5 exd4 11. Qa4+ c6 12. dxc6 dxe3 13. cxb7+ Bd7 14. Qd4 exf2+ 15. Kxf2 Ng4+ 16. Kg1 Bc6 17. bxa8=Q Bxa8 18. Qa4+ Qd7 19. Qxd7+ Kxd7 20. Rc1 Ne3 21. Kf2 Nxg2 22. Kxg2 Bd6 23. Nc3 Ke7 24. Nb5 Rb8 25. Nxd6 Kxd6 26. Rc2 e3+ 27. Kf1 Bd5 28. Rac1 Rf8+ 29. Ke1 Rf2 30. Rc7 Rxh2 31. Rf7 Bxf7 32. Kd1 Bg6 33. Rc6+ Kxc6 34. b4 Rh1# 0-1
+
+[Event "10-game color comparison"]
+[Site "Local engine match"]
+[Date "2026.10.29"]
+[Round "10"]
+[White "Previous engine"]
+[Black "Current engine"]
+[Result "1-0"]
+[Opening "Reti"]
+[TimeControl "0.25 seconds per move"]
+[Termination "checkmate"]
+
+1. Nf3 d5 2. c4 e6 3. g3 Nf6 4. Bg2 Nbd7 5. Qb3 Ne4 6. Nc3 Ndc5 7. Qc2 h5 8. b4 f5 9. bxc5 Bd7 10. c6 Bxc6 11. Nd4 Qd6 12. Bb2 h4 13. gxh4 Rxh4 14. Nf3 Qd8 15. Nxh4 Qxh4 16. Nxe4 O-O-O 17. O-O-O fxe4 18. Bf1 e3 19. Bh3 Bd7 20. cxd5 exf2 21. Bxe6 Qb4 22. Bxd7+ Rxd7 23. Qf5 Qc4+ 24. Kb1 Bc5 25. e4 g6 26. Qxd7+ Kxd7 27. d3 Qb4 28. d4 Ke7 29. dxc5 Qxe4+ 30. Kc1 Qe3+ 31. Kc2 Qe2+ 32. Rd2 Qe4+ 33. Kb3 Qf3+ 34. Kc2 Qe4+ 35. Kb3 Qf3+ 36. Kc2 f1=N 37. Rxf1 Qxf1 38. d6+ cxd6 39. cxd6+ Kf8 40. Rd1 Qf5+ 41. Kd2 Qd5+ 42. Kc2 Qf5+ 43. Kd2 Qd5+ 44. Kc2 Qc5+ 45. Bc3 Qf5+ 46. Rd3 Qe4 47. d7 Qa4+ 48. Kc1 Qh4 49. d8=Q+ Qxd8 50. Rxd8+ Ke7 51. Rd5 Ke6 52. Re5+ Kf7 53. Kd2 b6 54. Rd5 Ke6 55. Re5+ Kf7 56. a4 a6 57. Rd5 Ke6 58. Re5+ Kf7 59. Rg5 b5 60. axb5 a5 61. b6 a4 62. b7 Ke7 63. b8=Q Kf7 64. Qc7+ Ke8 65. Rd5 a3 66. Rd8# 1-0

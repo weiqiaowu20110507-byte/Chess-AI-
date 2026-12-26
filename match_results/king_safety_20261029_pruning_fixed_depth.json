@@ -1,0 +1,211 @@
+{
+  "rows": [
+    {
+      "case_move": 38,
+      "depth": 6,
+      "configuration": "baseline",
+      "move": "b5b7",
+      "san": "Rb7",
+      "oracle_cp": -99991,
+      "search": {
+        "source": "search",
+        "completed_depth": 6,
+        "score": -37,
+        "main_nodes": 19164,
+        "qnodes": 37364,
+        "nodes": 56528,
+        "elapsed_seconds": 3.579578874981962,
+        "nps": 15791.801766146262,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60.0,
+        "requested_max_depth": 6,
+        "pvs_null_window_searches": 535,
+        "pvs_researches": 6,
+        "lmr_researches": 19,
+        "move": "b5b7",
+        "pv": [
+          "b5b7",
+          "e6c6",
+          "b7b5",
+          "f4f3",
+          "a3a4",
+          "g4f4"
+        ]
+      }
+    },
+    {
+      "case_move": 38,
+      "depth": 6,
+      "configuration": "no_futility",
+      "move": "b5b7",
+      "san": "Rb7",
+      "oracle_cp": -99991,
+      "search": {
+        "source": "search",
+        "completed_depth": 6,
+        "score": -37,
+        "main_nodes": 29751,
+        "qnodes": 50735,
+        "nodes": 80486,
+        "elapsed_seconds": 4.503080750000663,
+        "nps": 17873.541352770135,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60.0,
+        "requested_max_depth": 6,
+        "pvs_null_window_searches": 442,
+        "pvs_researches": 4,
+        "lmr_researches": 19,
+        "move": "b5b7",
+        "pv": [
+          "b5b7",
+          "e6c6",
+          "b7b5",
+          "f4f3",
+          "a3a4",
+          "g4f4"
+        ]
+      }
+    },
+    {
+      "case_move": 38,
+      "depth": 6,
+      "configuration": "no_lmr",
+      "move": "b5b7",
+      "san": "Rb7",
+      "oracle_cp": -99991,
+      "search": {
+        "source": "search",
+        "completed_depth": 6,
+        "score": -37,
+        "main_nodes": 39208,
+        "qnodes": 63730,
+        "nodes": 102938,
+        "elapsed_seconds": 6.257980625028722,
+        "nps": 16449.076174557114,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60.0,
+        "requested_max_depth": 6,
+        "pvs_null_window_searches": 608,
+        "pvs_researches": 6,
+        "lmr_researches": 0,
+        "move": "b5b7",
+        "pv": [
+          "b5b7",
+          "e6c6",
+          "b7b5",
+          "f4f3",
+          "a3a4",
+          "g4f4"
+        ]
+      }
+    },
+    {
+      "case_move": 42,
+      "depth": 7,
+      "configuration": "baseline",
+      "move": "d1d2",
+      "san": "Rd2",
+      "oracle_cp": -997,
+      "search": {
+        "source": "search",
+        "completed_depth": 7,
+        "score": 13,
+        "main_nodes": 33693,
+        "qnodes": 37736,
+        "nodes": 71429,
+        "elapsed_seconds": 3.708429625025019,
+        "nps": 19261.252665545217,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60.0,
+        "requested_max_depth": 7,
+        "pvs_null_window_searches": 1396,
+        "pvs_researches": 9,
+        "lmr_researches": 56,
+        "move": "d1d2",
+        "pv": [
+          "d1d2",
+          "c6c3",
+          "a3a4",
+          "c3b3",
+          "d2d6",
+          "b3b1",
+          "g1h2"
+        ]
+      }
+    },
+    {
+      "case_move": 42,
+      "depth": 7,
+      "configuration": "no_futility",
+      "move": "d1d2",
+      "san": "Rd2",
+      "oracle_cp": -1137,
+      "search": {
+        "source": "search",
+        "completed_depth": 7,
+        "score": 41,
+        "main_nodes": 44417,
+        "qnodes": 49326,
+        "nodes": 93743,
+        "elapsed_seconds": 4.271681332960725,
+        "nps": 21945.22313185432,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60.0,
+        "requested_max_depth": 7,
+        "pvs_null_window_searches": 1010,
+        "pvs_researches": 10,
+        "lmr_researches": 20,
+        "move": "d1d2",
+        "pv": [
+          "d1d2",
+          "g4h5",
+          "d2d7",
+          "c6c1",
+          "g1h2",
+          "a7f2",
+          "d7d5"
+        ]
+      }
+    },
+    {
+      "case_move": 42,
+      "depth": 7,
+      "configuration": "no_lmr",
+      "move": "d1d2",
+      "san": "Rd2",
+      "oracle_cp": -1243,
+      "search": {
+        "source": "search",
+        "completed_depth": 7,
+        "score": 41,
+        "main_nodes": 77362,
+        "qnodes": 84610,
+        "nodes": 161972,
+        "elapsed_seconds": 7.855617832974531,
+        "nps": 20618.62013196603,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60.0,
+        "requested_max_depth": 7,
+        "pvs_null_window_searches": 1670,
+        "pvs_researches": 15,
+        "lmr_researches": 0,
+        "move": "d1d2",
+        "pv": [
+          "d1d2",
+          "g4h5",
+          "d2d7",
+          "c6c1",
+          "g1h2",
+          "a7f2",
+          "d7d5"
+        ]
+      }
+    }
+  ]
+}

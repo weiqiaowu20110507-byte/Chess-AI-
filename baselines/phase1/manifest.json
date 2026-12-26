@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "phase1",
+  "description": "Phase 1 rules-complete engine with Phase 2 telemetry only; frozen before future strength changes",
+  "created_utc": "2026-09-07T12:12:36.849429+00:00",
+  "source": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "file": "chess_nnue.py",
+    "bytes": 139888,
+    "sha256": "59d0b20062a125e62e2554e92da5af50241f54d33c552ec1dee28769186f004f"
+  },
+  "checkpoint": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "file": "chess_nnue_weights.pt",
+    "bytes": 126052453,
+    "sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf"
+  }
+}

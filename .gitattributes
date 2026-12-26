@@ -1,0 +1,14 @@
+/baselines/blend20-20261029-candidate/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/code-improvements-pre/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/color-match-20261029-current/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/king-safety-20261029-candidate/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/king-safety-active-20261029-candidate/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/king-safety-endgame-20261029-candidate/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/legality-20261029-pre/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/nontraining-20261028-pre/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/phase1/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/phase7-pre/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/rating-blend20-20261029-current/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/baselines/white-4s-20261029-current/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/chess_nnue_weights.pt filter=lfs diff=lfs merge=lfs -text
+/pythonengine/chess_replay.pkl filter=lfs diff=lfs merge=lfs -text

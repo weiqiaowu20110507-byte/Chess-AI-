@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "phase7-pre",
+  "description": "Pre-change baseline for runtime validation, Syzygy, search, TT, and self-play improvements",
+  "created_utc": "2026-09-18T00:41:27.644645+00:00",
+  "source": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "file": "chess_nnue.py",
+    "bytes": 188533,
+    "sha256": "db583165a2e28e6359dd88edf893c8bf63b6dd183f1c3cca52d48c33f2725f9c"
+  },
+  "checkpoint": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "file": "chess_nnue_weights.pt",
+    "bytes": 126068608,
+    "sha256": "eed6b1bbd1ff41ce96c768ee2bd7b585b6c39b7ff66d1317fd43ceb1c085d188"
+  }
+}

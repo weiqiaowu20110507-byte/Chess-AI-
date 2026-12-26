@@ -1,0 +1,1271 @@
+{
+  "schema_version": 1,
+  "run_started_utc": "2026-09-09T10:31:13.819325+00:00",
+  "run_finished_utc": "2026-09-09T10:31:16.582165+00:00",
+  "elapsed_seconds": 2.7628989591030404,
+  "test_kind": "smoke",
+  "label": "Phase 2 pipeline self-check",
+  "configuration": {
+    "pairs_requested": 2,
+    "movetime_seconds": 0.1,
+    "max_depth": 1,
+    "max_plies_after_opening": 12,
+    "seed": 20260907,
+    "openings_file": "/Users/joewu/Documents/Python project/Python chess/match_openings.txt",
+    "openings_sha256": "83b75b9c52adb1cfe89b2621441b5e897830aa032727cb2ca11715405af6ec05",
+    "internal_book": false,
+    "book_file": null,
+    "book_sha256": null,
+    "tablebase": false,
+    "tablebase_path": null,
+    "threads_per_engine": 1
+  },
+  "environment": {
+    "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "python_chess": "1.11.2",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "harness_path": "/Users/joewu/Documents/Python project/Python chess/match_nnue.py",
+    "harness_sha256": "a1e45bf9f1db0b661f6013d1cbd49e7196b368a15c19e1e9c82d7760b9195cf6",
+    "argv": [
+      "match_nnue.py",
+      "--smoke",
+      "--seed",
+      "20260907",
+      "--label",
+      "Phase 2 pipeline self-check",
+      "--output",
+      "match_results/phase2_smoke.json"
+    ]
+  },
+  "engines": {
+    "candidate": {
+      "label": "candidate",
+      "source_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+      "source_sha256": "59d0b20062a125e62e2554e92da5af50241f54d33c552ec1dee28769186f004f",
+      "checkpoint_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+      "checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf",
+      "checkpoint_bytes": 126052453,
+      "games_trained": 219
+    },
+    "baseline": {
+      "label": "baseline",
+      "source_path": "/Users/joewu/Documents/Python project/Python chess/baselines/phase1/chess_nnue.py",
+      "source_sha256": "59d0b20062a125e62e2554e92da5af50241f54d33c552ec1dee28769186f004f",
+      "checkpoint_path": "/Users/joewu/Documents/Python project/Python chess/baselines/phase1/chess_nnue_weights.pt",
+      "checkpoint_sha256": "8a6587f6c15abe9c20a9022cfcd30a5c6837ef2a0cb898ffe97a37d2a96314bf",
+      "checkpoint_bytes": 126052453,
+      "games_trained": 219
+    }
+  },
+  "selected_openings": [
+    {
+      "name": "Ruy Lopez",
+      "moves": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1b5",
+        "a7a6"
+      ]
+    },
+    {
+      "name": "Queen's Gambit",
+      "moves": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "e7e6",
+        "b1c3",
+        "g8f6"
+      ]
+    }
+  ],
+  "summary": {
+    "candidate_wins": 0,
+    "draws": 0,
+    "candidate_losses": 0,
+    "scored_games": 0,
+    "unfinished_games": 4,
+    "invalid_games": 0,
+    "candidate_score": null,
+    "candidate_score_95ci_paired": null,
+    "completed_pairs_for_ci": 0,
+    "elo_estimate": null,
+    "elo_95ci": null,
+    "likelihood_of_superiority": 0.5,
+    "telemetry": {
+      "candidate": {
+        "searches": 24,
+        "total_nodes": 1801,
+        "mean_nodes": 75.04166666666667,
+        "mean_completed_depth": 0.9166666666666666,
+        "max_completed_depth": 1,
+        "total_wall_seconds": 1.326013543177396,
+        "mean_wall_seconds": 0.05525056429905817,
+        "soft_timeouts": 2
+      },
+      "baseline": {
+        "searches": 24,
+        "total_nodes": 1800,
+        "mean_nodes": 75,
+        "mean_completed_depth": 0.9166666666666666,
+        "max_completed_depth": 1,
+        "total_wall_seconds": 1.3268840379314497,
+        "mean_wall_seconds": 0.0552868349138104,
+        "soft_timeouts": 2
+      }
+    }
+  },
+  "games": [
+    {
+      "opening": {
+        "name": "Ruy Lopez",
+        "moves": [
+          "e2e4",
+          "e7e5",
+          "g1f3",
+          "b8c6",
+          "f1b5",
+          "a7a6"
+        ]
+      },
+      "candidate_color": "w",
+      "seed": 267109167406252161,
+      "moves": [
+        {
+          "ply": 7,
+          "fullmove": 4,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "b5c6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 104,
+            "main_nodes": 31,
+            "qnodes": 40,
+            "nodes": 71,
+            "elapsed_seconds": 0.04347341705579311,
+            "nps": 1633.1819490719975,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "b5c6",
+            "wall_seconds": 0.04349187505431473
+          }
+        },
+        {
+          "ply": 8,
+          "fullmove": 4,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "a6a5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -109,
+            "main_nodes": 27,
+            "qnodes": 76,
+            "nodes": 103,
+            "elapsed_seconds": 0.07739604206290096,
+            "nps": 1330.817406868045,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "a6a5",
+            "wall_seconds": 0.07740845798980445
+          }
+        },
+        {
+          "ply": 9,
+          "fullmove": 5,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "e1e2",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 331,
+            "main_nodes": 27,
+            "qnodes": 48,
+            "nodes": 75,
+            "elapsed_seconds": 0.046760750003159046,
+            "nps": 1603.909261398356,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e1e2",
+            "wall_seconds": 0.04677270899992436
+          }
+        },
+        {
+          "ply": 10,
+          "fullmove": 5,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "f8d6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -272,
+            "main_nodes": 28,
+            "qnodes": 47,
+            "nodes": 75,
+            "elapsed_seconds": 0.05443037499208003,
+            "nps": 1377.907097110997,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f8d6",
+            "wall_seconds": 0.054445625049993396
+          }
+        },
+        {
+          "ply": 11,
+          "fullmove": 6,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "c6b5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 289,
+            "main_nodes": 35,
+            "qnodes": 44,
+            "nodes": 79,
+            "elapsed_seconds": 0.043318584095686674,
+            "nps": 1823.6976496160732,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "c6b5",
+            "wall_seconds": 0.04332904203329235
+          }
+        },
+        {
+          "ply": 12,
+          "fullmove": 6,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "e8f8",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -166,
+            "main_nodes": 28,
+            "qnodes": 35,
+            "nodes": 63,
+            "elapsed_seconds": 0.038526374963112175,
+            "nps": 1635.2433900236026,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e8f8",
+            "wall_seconds": 0.038535083062015474
+          }
+        },
+        {
+          "ply": 13,
+          "fullmove": 7,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "e2e1",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 60,
+            "main_nodes": 36,
+            "qnodes": 36,
+            "nodes": 72,
+            "elapsed_seconds": 0.03193870803806931,
+            "nps": 2254.3178613918785,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e2e1",
+            "wall_seconds": 0.03194637503474951
+          }
+        },
+        {
+          "ply": 14,
+          "fullmove": 7,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "g8f6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 95,
+            "main_nodes": 13,
+            "qnodes": 24,
+            "nodes": 37,
+            "elapsed_seconds": 0.025796000030823052,
+            "nps": 1434.3309023022773,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "g8f6",
+            "wall_seconds": 0.025800750008784235
+          }
+        },
+        {
+          "ply": 15,
+          "fullmove": 8,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "b1c3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 86,
+            "main_nodes": 27,
+            "qnodes": 42,
+            "nodes": 69,
+            "elapsed_seconds": 0.04311812506057322,
+            "nps": 1600.255110885907,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "b1c3",
+            "wall_seconds": 0.043122416944243014
+          }
+        },
+        {
+          "ply": 16,
+          "fullmove": 8,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "f6g4",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -46,
+            "main_nodes": 28,
+            "qnodes": 42,
+            "nodes": 70,
+            "elapsed_seconds": 0.04591083305422217,
+            "nps": 1524.6946165696395,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f6g4",
+            "wall_seconds": 0.04591508291196078
+          }
+        },
+        {
+          "ply": 17,
+          "fullmove": 9,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "h2h3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 218,
+            "main_nodes": 25,
+            "qnodes": 40,
+            "nodes": 65,
+            "elapsed_seconds": 0.041900833952240646,
+            "nps": 1551.2817733911506,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "h2h3",
+            "wall_seconds": 0.04190508299507201
+          }
+        },
+        {
+          "ply": 18,
+          "fullmove": 9,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "g4f6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -110,
+            "main_nodes": 32,
+            "qnodes": 55,
+            "nodes": 87,
+            "elapsed_seconds": 0.058938250062055886,
+            "nps": 1476.12119308595,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "g4f6",
+            "wall_seconds": 0.05894262494985014
+          }
+        }
+      ],
+      "status": "unfinished",
+      "termination": "max_plies",
+      "winner": null,
+      "candidate_score": null,
+      "pair_index": 1,
+      "game_in_pair": 1
+    },
+    {
+      "opening": {
+        "name": "Ruy Lopez",
+        "moves": [
+          "e2e4",
+          "e7e5",
+          "g1f3",
+          "b8c6",
+          "f1b5",
+          "a7a6"
+        ]
+      },
+      "candidate_color": "b",
+      "seed": 267109167406252161,
+      "moves": [
+        {
+          "ply": 7,
+          "fullmove": 4,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "b5c6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 104,
+            "main_nodes": 31,
+            "qnodes": 40,
+            "nodes": 71,
+            "elapsed_seconds": 0.041171417105942965,
+            "nps": 1724.497357409429,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "b5c6",
+            "wall_seconds": 0.04117604100611061
+          }
+        },
+        {
+          "ply": 8,
+          "fullmove": 4,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "a6a5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -109,
+            "main_nodes": 27,
+            "qnodes": 76,
+            "nodes": 103,
+            "elapsed_seconds": 0.07739874999970198,
+            "nps": 1330.7708457875171,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "a6a5",
+            "wall_seconds": 0.07740329089574516
+          }
+        },
+        {
+          "ply": 9,
+          "fullmove": 5,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "e1e2",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 331,
+            "main_nodes": 27,
+            "qnodes": 48,
+            "nodes": 75,
+            "elapsed_seconds": 0.04794820793904364,
+            "nps": 1564.1877605800657,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e1e2",
+            "wall_seconds": 0.047955458983778954
+          }
+        },
+        {
+          "ply": 10,
+          "fullmove": 5,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "f8d6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -272,
+            "main_nodes": 28,
+            "qnodes": 47,
+            "nodes": 75,
+            "elapsed_seconds": 0.05127104197163135,
+            "nps": 1462.8140391899597,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f8d6",
+            "wall_seconds": 0.051279415958561
+          }
+        },
+        {
+          "ply": 11,
+          "fullmove": 6,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "c6b5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 289,
+            "main_nodes": 35,
+            "qnodes": 44,
+            "nodes": 79,
+            "elapsed_seconds": 0.04239737498573959,
+            "nps": 1863.3229068208057,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "c6b5",
+            "wall_seconds": 0.04240420798305422
+          }
+        },
+        {
+          "ply": 12,
+          "fullmove": 6,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "e8f8",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -166,
+            "main_nodes": 28,
+            "qnodes": 35,
+            "nodes": 63,
+            "elapsed_seconds": 0.03813637502025813,
+            "nps": 1651.9661338167107,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e8f8",
+            "wall_seconds": 0.0381417500320822
+          }
+        },
+        {
+          "ply": 13,
+          "fullmove": 7,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "e2e1",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 60,
+            "main_nodes": 36,
+            "qnodes": 36,
+            "nodes": 72,
+            "elapsed_seconds": 0.03174566605594009,
+            "nps": 2268.026125932479,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e2e1",
+            "wall_seconds": 0.03175029100384563
+          }
+        },
+        {
+          "ply": 14,
+          "fullmove": 7,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "g8f6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 95,
+            "main_nodes": 13,
+            "qnodes": 24,
+            "nodes": 37,
+            "elapsed_seconds": 0.025896542007103562,
+            "nps": 1428.7621872391571,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "g8f6",
+            "wall_seconds": 0.025900250067934394
+          }
+        },
+        {
+          "ply": 15,
+          "fullmove": 8,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "b1c3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 86,
+            "main_nodes": 27,
+            "qnodes": 42,
+            "nodes": 69,
+            "elapsed_seconds": 0.04390529193915427,
+            "nps": 1571.564541596102,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "b1c3",
+            "wall_seconds": 0.04390925006009638
+          }
+        },
+        {
+          "ply": 16,
+          "fullmove": 8,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "f6g4",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -46,
+            "main_nodes": 28,
+            "qnodes": 42,
+            "nodes": 70,
+            "elapsed_seconds": 0.04542600002605468,
+            "nps": 1540.967726849174,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f6g4",
+            "wall_seconds": 0.0454306669998914
+          }
+        },
+        {
+          "ply": 17,
+          "fullmove": 9,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "h2h3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 218,
+            "main_nodes": 25,
+            "qnodes": 40,
+            "nodes": 65,
+            "elapsed_seconds": 0.04165041702799499,
+            "nps": 1560.6086238298833,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "h2h3",
+            "wall_seconds": 0.041654417058452964
+          }
+        },
+        {
+          "ply": 18,
+          "fullmove": 9,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "g4f6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -110,
+            "main_nodes": 32,
+            "qnodes": 55,
+            "nodes": 87,
+            "elapsed_seconds": 0.05908725003246218,
+            "nps": 1472.398866967116,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "g4f6",
+            "wall_seconds": 0.05909125006292015
+          }
+        }
+      ],
+      "status": "unfinished",
+      "termination": "max_plies",
+      "winner": null,
+      "candidate_score": null,
+      "pair_index": 1,
+      "game_in_pair": 2
+    },
+    {
+      "opening": {
+        "name": "Queen's Gambit",
+        "moves": [
+          "d2d4",
+          "d7d5",
+          "c2c4",
+          "e7e6",
+          "b1c3",
+          "g8f6"
+        ]
+      },
+      "candidate_color": "w",
+      "seed": 6863540048510193076,
+      "moves": [
+        {
+          "ply": 7,
+          "fullmove": 4,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "a2a4",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 61,
+            "main_nodes": 33,
+            "qnodes": 45,
+            "nodes": 78,
+            "elapsed_seconds": 0.048066334100440145,
+            "nps": 1622.7574134738466,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "a2a4",
+            "wall_seconds": 0.04807279200758785
+          }
+        },
+        {
+          "ply": 8,
+          "fullmove": 4,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "a7a5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -3,
+            "main_nodes": 33,
+            "qnodes": 63,
+            "nodes": 96,
+            "elapsed_seconds": 0.07341249997261912,
+            "nps": 1307.6792104315398,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "a7a5",
+            "wall_seconds": 0.07341733295470476
+          }
+        },
+        {
+          "ply": 9,
+          "fullmove": 5,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "e2e3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 109,
+            "main_nodes": 32,
+            "qnodes": 48,
+            "nodes": 80,
+            "elapsed_seconds": 0.05313270806800574,
+            "nps": 1505.6638915826804,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e2e3",
+            "wall_seconds": 0.053137707989662886
+          }
+        },
+        {
+          "ply": 10,
+          "fullmove": 5,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "b8c6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 14,
+            "main_nodes": 33,
+            "qnodes": 55,
+            "nodes": 88,
+            "elapsed_seconds": 0.06827562500257045,
+            "nps": 1288.8933641645458,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "b8c6",
+            "wall_seconds": 0.06828075007069856
+          }
+        },
+        {
+          "ply": 11,
+          "fullmove": 6,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "h2h3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 93,
+            "main_nodes": 36,
+            "qnodes": 56,
+            "nodes": 92,
+            "elapsed_seconds": 0.06437499995809048,
+            "nps": 1429.126214522625,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "h2h3",
+            "wall_seconds": 0.06437962502241135
+          }
+        },
+        {
+          "ply": 12,
+          "fullmove": 6,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "h7h6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 41,
+            "main_nodes": 34,
+            "qnodes": 62,
+            "nodes": 96,
+            "elapsed_seconds": 0.07766375003848225,
+            "nps": 1236.0979215197847,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "h7h6",
+            "wall_seconds": 0.077667957986705
+          }
+        },
+        {
+          "ply": 13,
+          "fullmove": 7,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "g1f3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 66,
+            "main_nodes": 35,
+            "qnodes": 57,
+            "nodes": 92,
+            "elapsed_seconds": 0.06693420896772295,
+            "nps": 1374.4840107748832,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "g1f3",
+            "wall_seconds": 0.06694279203657061
+          }
+        },
+        {
+          "ply": 14,
+          "fullmove": 7,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "f6e4",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 82,
+            "main_nodes": 35,
+            "qnodes": 50,
+            "nodes": 85,
+            "elapsed_seconds": 0.06307104101870209,
+            "nps": 1347.6866502773507,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f6e4",
+            "wall_seconds": 0.0630754999583587
+          }
+        },
+        {
+          "ply": 15,
+          "fullmove": 8,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "f3e5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 58,
+            "main_nodes": 4,
+            "qnodes": 31,
+            "nodes": 35,
+            "elapsed_seconds": 0.0451726249884814,
+            "nps": 774.8055378434323,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f3e5",
+            "wall_seconds": 0.04517629195470363
+          }
+        },
+        {
+          "ply": 16,
+          "fullmove": 8,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "c6e5",
+          "search": {
+            "source": "search",
+            "completed_depth": 0,
+            "score": null,
+            "main_nodes": 10,
+            "qnodes": 75,
+            "nodes": 85,
+            "elapsed_seconds": 0.1014768750173971,
+            "nps": 837.6292626810559,
+            "timed_out": true,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "c6e5",
+            "wall_seconds": 0.10148091590963304
+          }
+        },
+        {
+          "ply": 17,
+          "fullmove": 9,
+          "color": "w",
+          "engine": "candidate",
+          "uci": "d4e5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 106,
+            "main_nodes": 4,
+            "qnodes": 8,
+            "nodes": 12,
+            "elapsed_seconds": 0.013627958949655294,
+            "nps": 880.5427169490797,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "d4e5",
+            "wall_seconds": 0.013631792040541768
+          }
+        },
+        {
+          "ply": 18,
+          "fullmove": 9,
+          "color": "b",
+          "engine": "baseline",
+          "uci": "d5c4",
+          "search": {
+            "source": "search",
+            "completed_depth": 0,
+            "score": null,
+            "main_nodes": 13,
+            "qnodes": 82,
+            "nodes": 95,
+            "elapsed_seconds": 0.10212537494953722,
+            "nps": 930.2291428251006,
+            "timed_out": true,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "d5c4",
+            "wall_seconds": 0.10212895809672773
+          }
+        }
+      ],
+      "status": "unfinished",
+      "termination": "max_plies",
+      "winner": null,
+      "candidate_score": null,
+      "pair_index": 2,
+      "game_in_pair": 1
+    },
+    {
+      "opening": {
+        "name": "Queen's Gambit",
+        "moves": [
+          "d2d4",
+          "d7d5",
+          "c2c4",
+          "e7e6",
+          "b1c3",
+          "g8f6"
+        ]
+      },
+      "candidate_color": "b",
+      "seed": 6863540048510193076,
+      "moves": [
+        {
+          "ply": 7,
+          "fullmove": 4,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "a2a4",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 61,
+            "main_nodes": 33,
+            "qnodes": 45,
+            "nodes": 78,
+            "elapsed_seconds": 0.04790470900479704,
+            "nps": 1628.2324143162898,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "a2a4",
+            "wall_seconds": 0.047909250017255545
+          }
+        },
+        {
+          "ply": 8,
+          "fullmove": 4,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "a7a5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": -3,
+            "main_nodes": 33,
+            "qnodes": 63,
+            "nodes": 96,
+            "elapsed_seconds": 0.07264187501277775,
+            "nps": 1321.5517906594998,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "a7a5",
+            "wall_seconds": 0.07264754199422896
+          }
+        },
+        {
+          "ply": 9,
+          "fullmove": 5,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "e2e3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 109,
+            "main_nodes": 32,
+            "qnodes": 48,
+            "nodes": 80,
+            "elapsed_seconds": 0.05308262491598725,
+            "nps": 1507.0844768248426,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "e2e3",
+            "wall_seconds": 0.05308716697618365
+          }
+        },
+        {
+          "ply": 10,
+          "fullmove": 5,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "b8c6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 14,
+            "main_nodes": 33,
+            "qnodes": 55,
+            "nodes": 88,
+            "elapsed_seconds": 0.0691215000115335,
+            "nps": 1273.1205194522176,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "b8c6",
+            "wall_seconds": 0.06912595801986754
+          }
+        },
+        {
+          "ply": 11,
+          "fullmove": 6,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "h2h3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 93,
+            "main_nodes": 36,
+            "qnodes": 56,
+            "nodes": 92,
+            "elapsed_seconds": 0.06450337497517467,
+            "nps": 1426.2819586635262,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "h2h3",
+            "wall_seconds": 0.06450779200531542
+          }
+        },
+        {
+          "ply": 12,
+          "fullmove": 6,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "h7h6",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 41,
+            "main_nodes": 34,
+            "qnodes": 62,
+            "nodes": 96,
+            "elapsed_seconds": 0.07803695893380791,
+            "nps": 1230.1863285245213,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "h7h6",
+            "wall_seconds": 0.07804145792033523
+          }
+        },
+        {
+          "ply": 13,
+          "fullmove": 7,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "g1f3",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 66,
+            "main_nodes": 35,
+            "qnodes": 57,
+            "nodes": 92,
+            "elapsed_seconds": 0.06687049998436123,
+            "nps": 1375.7935116608328,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "g1f3",
+            "wall_seconds": 0.06687504099681973
+          }
+        },
+        {
+          "ply": 14,
+          "fullmove": 7,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "f6e4",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 82,
+            "main_nodes": 35,
+            "qnodes": 50,
+            "nodes": 85,
+            "elapsed_seconds": 0.06322041689418256,
+            "nps": 1344.502364517333,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f6e4",
+            "wall_seconds": 0.06322504195850343
+          }
+        },
+        {
+          "ply": 15,
+          "fullmove": 8,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "f3e5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 58,
+            "main_nodes": 4,
+            "qnodes": 31,
+            "nodes": 35,
+            "elapsed_seconds": 0.044969665934331715,
+            "nps": 778.3024239297171,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "f3e5",
+            "wall_seconds": 0.04497333290055394
+          }
+        },
+        {
+          "ply": 16,
+          "fullmove": 8,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "c6e5",
+          "search": {
+            "source": "search",
+            "completed_depth": 0,
+            "score": null,
+            "main_nodes": 10,
+            "qnodes": 76,
+            "nodes": 86,
+            "elapsed_seconds": 0.10185454203747213,
+            "nps": 844.3413350026229,
+            "timed_out": true,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "c6e5",
+            "wall_seconds": 0.1018585420679301
+          }
+        },
+        {
+          "ply": 17,
+          "fullmove": 9,
+          "color": "w",
+          "engine": "baseline",
+          "uci": "d4e5",
+          "search": {
+            "source": "search",
+            "completed_depth": 1,
+            "score": 106,
+            "main_nodes": 4,
+            "qnodes": 8,
+            "nodes": 12,
+            "elapsed_seconds": 0.013579083024524152,
+            "nps": 883.712101791241,
+            "timed_out": false,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "d4e5",
+            "wall_seconds": 0.013582749990746379
+          }
+        },
+        {
+          "ply": 18,
+          "fullmove": 9,
+          "color": "b",
+          "engine": "candidate",
+          "uci": "d5c4",
+          "search": {
+            "source": "search",
+            "completed_depth": 0,
+            "score": null,
+            "main_nodes": 13,
+            "qnodes": 82,
+            "nodes": 95,
+            "elapsed_seconds": 0.10195620800368488,
+            "nps": 931.7725900179274,
+            "timed_out": true,
+            "requested_time_seconds": 0.1,
+            "requested_max_depth": 1,
+            "move": "d5c4",
+            "wall_seconds": 0.10195987508632243
+          }
+        }
+      ],
+      "status": "unfinished",
+      "termination": "max_plies",
+      "winner": null,
+      "candidate_score": null,
+      "pair_index": 2,
+      "game_in_pair": 2
+    }
+  ]
+}

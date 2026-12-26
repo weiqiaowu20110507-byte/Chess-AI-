@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 --version)",
+      "Bash(brew list *)",
+      "Bash(brew uses *)",
+      "Bash(brew uninstall *)",
+      "Bash(echo \"=== exit: $? ===\")",
+      "Bash(python3 /tmp/bench_nps.py)",
+      "Bash(cat)",
+      "Bash(python3 /tmp/rawmoves_harness.py)",
+      "Bash(python3 -m py_compile chess.py)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 /tmp/diff_rawmoves.py)",
+      "Bash(rm -f /tmp/bench_eval.py /tmp/bench_search.py /tmp/bench_neg.py /tmp/bench_nps.py /tmp/rawmoves_harness.py /tmp/diff_rawmoves.py)",
+      "Bash(python3 /tmp/diff_search.py)",
+      "Bash(python3 -)",
+      "Read(//private/tmp/**)",
+      "Bash(ln -sf \"/Users/joewu/Documents/python project/chess_weights.pt\" /tmp/chess_weights.pt)",
+      "Bash(ln -sf \"/Users/joewu/Documents/python project/chess_opening_book.pkl\" /tmp/chess_opening_book.pkl)",
+      "Bash(ln -sf \"/Users/joewu/Documents/python project/chess_replay.pkl\" /tmp/chess_replay.pkl)",
+      "Bash(python3 /tmp/diff_eval.py)"
+    ]
+  }
+}

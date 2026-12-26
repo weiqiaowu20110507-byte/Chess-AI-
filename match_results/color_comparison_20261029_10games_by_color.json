@@ -1,0 +1,97 @@
+{
+  "match_report": "/Users/joewu/Documents/Python project/Python chess/match_results/color_comparison_20261029_10games.json",
+  "by_color": {
+    "white": {
+      "games": 5,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "points": 3.0,
+      "scored_games": 5,
+      "score_percent": 60.0,
+      "terminations": {
+        "checkmate": 5
+      }
+    },
+    "black": {
+      "games": 5,
+      "wins": 1,
+      "draws": 1,
+      "losses": 3,
+      "points": 1.5,
+      "scored_games": 5,
+      "score_percent": 30.0,
+      "terminations": {
+        "checkmate": 4,
+        "threefold_repetition": 1
+      }
+    }
+  },
+  "overall": {
+    "candidate_wins": 4,
+    "draws": 1,
+    "candidate_losses": 5,
+    "scored_games": 10,
+    "unfinished_games": 0,
+    "invalid_games": 0,
+    "candidate_score": 0.45,
+    "candidate_score_95ci_paired": [
+      0.2,
+      0.75
+    ],
+    "completed_pairs_for_ci": 5,
+    "elo_estimate": -34.86007028756008,
+    "elo_95ci": [
+      -240.82399653118495,
+      190.84850188786498
+    ],
+    "likelihood_of_superiority": 0.36944134018176367,
+    "telemetry": {
+      "candidate": {
+        "searches": 658,
+        "total_nodes": 3291136,
+        "mean_nodes": 5001.726443768997,
+        "mean_completed_depth": 3.8328267477203646,
+        "max_completed_depth": 6,
+        "total_wall_seconds": 164.58791053568712,
+        "mean_wall_seconds": 0.25013360263782236,
+        "soft_timeouts": 658,
+        "cancelled_searches": 0,
+        "pvs_null_window_searches": 41949,
+        "pvs_researches": 960,
+        "lmr_researches": 1970
+      },
+      "baseline": {
+        "searches": 658,
+        "total_nodes": 3189802,
+        "mean_nodes": 4847.723404255319,
+        "mean_completed_depth": 3.8328267477203646,
+        "max_completed_depth": 6,
+        "total_wall_seconds": 164.57181566610234,
+        "mean_wall_seconds": 0.2501091423496996,
+        "soft_timeouts": 658,
+        "cancelled_searches": 0,
+        "pvs_null_window_searches": 38698,
+        "pvs_researches": 958,
+        "lmr_researches": 1624
+      }
+    }
+  },
+  "configuration": {
+    "pairs_requested": 5,
+    "movetime_seconds": 0.25,
+    "max_depth": null,
+    "max_plies_after_opening": 600,
+    "seed": 20261029,
+    "openings_file": "/Users/joewu/Documents/Python project/Python chess/match_openings.txt",
+    "openings_sha256": "83b75b9c52adb1cfe89b2621441b5e897830aa032727cb2ca11715405af6ec05",
+    "internal_book": false,
+    "book_file": null,
+    "book_sha256": null,
+    "tablebase": false,
+    "tablebase_path": null,
+    "threads_per_engine": 1
+  },
+  "opponent": "legality-20261029-pre",
+  "same_checkpoint": false
+}

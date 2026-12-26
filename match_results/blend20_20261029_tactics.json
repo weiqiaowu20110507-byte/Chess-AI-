@@ -1,0 +1,305 @@
+{
+  "movetime_seconds": 4.0,
+  "engines": {
+    "baseline": {
+      "label": "baseline",
+      "source_path": "/Users/joewu/Documents/Python project/Python chess/baselines/white-4s-20261029-current/chess_nnue.py",
+      "source_sha256": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+      "source_files": {
+        "chess_nnue.py": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+        "chess_engine/__init__.py": "97b212392d10cb1abbbfeb56c8301a1182ec5fa059a5c6d517ce7021bb35db22",
+        "chess_engine/_dependencies.py": "0352b3eb5bedbfc800bf52a24ec85c0df4d1a25de409eafb453d03271e76b512",
+        "chess_engine/board.py": "b8844fcfade9735af437779baef07a10f23ea8ceb1fd30bf924bc7786a5c25e1",
+        "chess_engine/book.py": "61a43b076a1721da0aac2a3da168c49e93797eaac2dd800142513032484eff3c",
+        "chess_engine/cli.py": "e27128cb82a6af4191e08bfd7131116ed100535c31c04c6c086c14fb1026a552",
+        "chess_engine/config.py": "89ff0e38a0fb75c8e975bf3197b5ed20b0aa538fd459750c384aa172ff367b99",
+        "chess_engine/evaluation.py": "245a31d3977152c9e780813797c9d86990b5586aef412ccbec6deb9c67f1f20f",
+        "chess_engine/network.py": "5fd549fe95c419077d9894aa154bbac5409d8ec0cb725deb38178a40ef7a7c04",
+        "chess_engine/search.py": "ac41d525c7c1684f4dfb73d6d4b9dab4b98f2c6f647dbe4ec859cd9ca76fcbbc",
+        "chess_engine/state.py": "c7afa45f44070505a7e629418d14544056687c0e046152671151417d210482db",
+        "chess_engine/training.py": "36d60fde5c26d6d0b27124edc09ecb97d05605461173cf44c5f60f5248aaf106"
+      },
+      "checkpoint_path": "/Users/joewu/Documents/Python project/Python chess/baselines/white-4s-20261029-current/chess_nnue_weights.pt",
+      "checkpoint_sha256": "05be6ba1e3a05870107ca3d8aa475c0a883654ecfe160663e432007edd147990",
+      "checkpoint_bytes": 126070016,
+      "games_trained": 620,
+      "eval_blend": 0.438
+    },
+    "candidate": {
+      "label": "candidate",
+      "source_path": "/Users/joewu/Documents/Python project/Python chess/baselines/blend20-20261029-candidate/chess_nnue.py",
+      "source_sha256": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+      "source_files": {
+        "chess_nnue.py": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+        "chess_engine/__init__.py": "97b212392d10cb1abbbfeb56c8301a1182ec5fa059a5c6d517ce7021bb35db22",
+        "chess_engine/_dependencies.py": "0352b3eb5bedbfc800bf52a24ec85c0df4d1a25de409eafb453d03271e76b512",
+        "chess_engine/board.py": "b8844fcfade9735af437779baef07a10f23ea8ceb1fd30bf924bc7786a5c25e1",
+        "chess_engine/book.py": "61a43b076a1721da0aac2a3da168c49e93797eaac2dd800142513032484eff3c",
+        "chess_engine/cli.py": "e27128cb82a6af4191e08bfd7131116ed100535c31c04c6c086c14fb1026a552",
+        "chess_engine/config.py": "89ff0e38a0fb75c8e975bf3197b5ed20b0aa538fd459750c384aa172ff367b99",
+        "chess_engine/evaluation.py": "245a31d3977152c9e780813797c9d86990b5586aef412ccbec6deb9c67f1f20f",
+        "chess_engine/network.py": "5fd549fe95c419077d9894aa154bbac5409d8ec0cb725deb38178a40ef7a7c04",
+        "chess_engine/search.py": "ac41d525c7c1684f4dfb73d6d4b9dab4b98f2c6f647dbe4ec859cd9ca76fcbbc",
+        "chess_engine/state.py": "c7afa45f44070505a7e629418d14544056687c0e046152671151417d210482db",
+        "chess_engine/training.py": "36d60fde5c26d6d0b27124edc09ecb97d05605461173cf44c5f60f5248aaf106"
+      },
+      "checkpoint_path": "/Users/joewu/Documents/Python project/Python chess/baselines/blend20-20261029-candidate/chess_nnue_weights.pt",
+      "checkpoint_sha256": "92910a8e110618324c0acfb4f758e9c712ad35308d9711a1c29d30d8bd8e8ddd",
+      "checkpoint_bytes": 126070336,
+      "games_trained": 620,
+      "eval_blend": 0.2
+    }
+  },
+  "rows": [
+    {
+      "engine": "baseline",
+      "case": "recorded_missed_win_white",
+      "fen": "rnb2b1r/1pNqkppp/p3pn2/3p4/Q1PP4/8/PP2PPPP/R1B1KBNR w KQ - 1 7",
+      "expected_uci": "a4d7",
+      "actual_uci": "a4a5",
+      "passed": false,
+      "search": {
+        "source": "search",
+        "completed_depth": 5,
+        "score": 432,
+        "main_nodes": 12668,
+        "qnodes": 33229,
+        "nodes": 45897,
+        "elapsed_seconds": 4.000070541980676,
+        "nps": 11474.047649488108,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 388,
+        "pvs_researches": 4,
+        "lmr_researches": 16,
+        "move": "a4a5",
+        "pv": [
+          "a4a5",
+          "d5c4",
+          "g1f3",
+          "b8c6",
+          "a5b6"
+        ]
+      }
+    },
+    {
+      "engine": "baseline",
+      "case": "recorded_missed_win_black",
+      "fen": "r1b1kbnr/pp2pppp/8/q1pp4/3P4/P3PN2/1PnQKPPP/RNB2B1R b kq - 1 7",
+      "expected_uci": "a5d2",
+      "actual_uci": "a5a4",
+      "passed": false,
+      "search": {
+        "source": "search",
+        "completed_depth": 5,
+        "score": 432,
+        "main_nodes": 13294,
+        "qnodes": 33886,
+        "nodes": 47180,
+        "elapsed_seconds": 4.000096666044556,
+        "nps": 11794.71496288947,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 433,
+        "pvs_researches": 5,
+        "lmr_researches": 16,
+        "move": "a5a4",
+        "pv": [
+          "a5a4",
+          "d4c5",
+          "g8f6",
+          "b1c3",
+          "a4b3"
+        ]
+      }
+    },
+    {
+      "engine": "baseline",
+      "case": "mate_in_one_white",
+      "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+      "expected_uci": "d1d8",
+      "actual_uci": "d1d8",
+      "passed": true,
+      "search": {
+        "source": "search",
+        "completed_depth": 8,
+        "score": 98999,
+        "main_nodes": 88441,
+        "qnodes": 65612,
+        "nodes": 154053,
+        "elapsed_seconds": 4.00004362501204,
+        "nps": 38512.82996933222,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 2759,
+        "pvs_researches": 0,
+        "lmr_researches": 0,
+        "move": "d1d8",
+        "pv": [
+          "d1d8"
+        ]
+      }
+    },
+    {
+      "engine": "baseline",
+      "case": "mate_in_one_black",
+      "fen": "3r2k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1",
+      "expected_uci": "d8d1",
+      "actual_uci": "d8d1",
+      "passed": true,
+      "search": {
+        "source": "search",
+        "completed_depth": 8,
+        "score": 98999,
+        "main_nodes": 82218,
+        "qnodes": 59655,
+        "nodes": 141873,
+        "elapsed_seconds": 4.0000479579903185,
+        "nps": 35467.8247586009,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 3164,
+        "pvs_researches": 0,
+        "lmr_researches": 0,
+        "move": "d8d1",
+        "pv": [
+          "d8d1"
+        ]
+      }
+    },
+    {
+      "engine": "candidate",
+      "case": "recorded_missed_win_white",
+      "fen": "rnb2b1r/1pNqkppp/p3pn2/3p4/Q1PP4/8/PP2PPPP/R1B1KBNR w KQ - 1 7",
+      "expected_uci": "a4d7",
+      "actual_uci": "a4d7",
+      "passed": true,
+      "search": {
+        "source": "search",
+        "completed_depth": 6,
+        "score": 365,
+        "main_nodes": 19266,
+        "qnodes": 32457,
+        "nodes": 51723,
+        "elapsed_seconds": 4.000086083018687,
+        "nps": 12930.471726490185,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 1261,
+        "pvs_researches": 5,
+        "lmr_researches": 7,
+        "move": "a4d7",
+        "pv": [
+          "a4d7",
+          "e7d7",
+          "c7a8",
+          "f8b4",
+          "c1d2",
+          "b4d2"
+        ]
+      }
+    },
+    {
+      "engine": "candidate",
+      "case": "recorded_missed_win_black",
+      "fen": "r1b1kbnr/pp2pppp/8/q1pp4/3P4/P3PN2/1PnQKPPP/RNB2B1R b kq - 1 7",
+      "expected_uci": "a5d2",
+      "actual_uci": "a5d2",
+      "passed": true,
+      "search": {
+        "source": "search",
+        "completed_depth": 6,
+        "score": 365,
+        "main_nodes": 20742,
+        "qnodes": 32889,
+        "nodes": 53631,
+        "elapsed_seconds": 4.000183166994248,
+        "nps": 13407.136063796432,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 1341,
+        "pvs_researches": 4,
+        "lmr_researches": 9,
+        "move": "a5d2",
+        "pv": [
+          "a5d2",
+          "e2d2",
+          "c2a1",
+          "f1b5",
+          "c8d7",
+          "b5d7"
+        ]
+      }
+    },
+    {
+      "engine": "candidate",
+      "case": "mate_in_one_white",
+      "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+      "expected_uci": "d1d8",
+      "actual_uci": "d1d8",
+      "passed": true,
+      "search": {
+        "source": "search",
+        "completed_depth": 8,
+        "score": 98999,
+        "main_nodes": 89658,
+        "qnodes": 66333,
+        "nodes": 155991,
+        "elapsed_seconds": 4.000059209007304,
+        "nps": 38997.17275402839,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 2798,
+        "pvs_researches": 0,
+        "lmr_researches": 0,
+        "move": "d1d8",
+        "pv": [
+          "d1d8"
+        ]
+      }
+    },
+    {
+      "engine": "candidate",
+      "case": "mate_in_one_black",
+      "fen": "3r2k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1",
+      "expected_uci": "d8d1",
+      "actual_uci": "d8d1",
+      "passed": true,
+      "search": {
+        "source": "search",
+        "completed_depth": 8,
+        "score": 98999,
+        "main_nodes": 82307,
+        "qnodes": 59714,
+        "nodes": 142021,
+        "elapsed_seconds": 4.000031666946597,
+        "nps": 35504.968916511345,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 3168,
+        "pvs_researches": 0,
+        "lmr_researches": 0,
+        "move": "d8d1",
+        "pv": [
+          "d8d1"
+        ]
+      }
+    }
+  ]
+}

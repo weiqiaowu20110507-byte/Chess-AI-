@@ -1,0 +1,12 @@
+{
+    // Stop VS Code's terminal from rewriting piece colours: with the default
+    // minimum-contrast enforcement (4.5), black pieces on dark squares get
+    // lightened and white pieces on light squares get darkened, making the
+    // chess board render half-and-half. 1 = trust the program's own colours.
+    "terminal.integrated.minimumContrastRatio": 1,
+
+    // Point Pylance / Run button at the python.org 3.14 install (where
+    // numpy and torch are installed) instead of a stale interpreter.
+    "python.defaultInterpreterPath": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

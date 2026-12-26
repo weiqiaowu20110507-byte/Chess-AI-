@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "name": "nontraining-20261028-pre",
+  "description": "Engine and current weights before target-centric capture-exchange optimization",
+  "created_utc": "2026-10-28T11:56:51.016640+00:00",
+  "source": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "file": "chess_nnue.py",
+    "bytes": 2865,
+    "sha256": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806"
+  },
+  "source_files": {
+    "chess_nnue.py": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+    "chess_engine/__init__.py": "97b212392d10cb1abbbfeb56c8301a1182ec5fa059a5c6d517ce7021bb35db22",
+    "chess_engine/_dependencies.py": "0352b3eb5bedbfc800bf52a24ec85c0df4d1a25de409eafb453d03271e76b512",
+    "chess_engine/board.py": "1be42fe56d2a95748c1b36fb7e4fce972f75e8f44e2a5d54ab644e86d8c17be4",
+    "chess_engine/book.py": "61a43b076a1721da0aac2a3da168c49e93797eaac2dd800142513032484eff3c",
+    "chess_engine/cli.py": "e27128cb82a6af4191e08bfd7131116ed100535c31c04c6c086c14fb1026a552",
+    "chess_engine/config.py": "89ff0e38a0fb75c8e975bf3197b5ed20b0aa538fd459750c384aa172ff367b99",
+    "chess_engine/evaluation.py": "c8b10d0b88d7b9314d170ea5ad017496cd066a01989e648b62d0fb20c45fdf07",
+    "chess_engine/network.py": "5fd549fe95c419077d9894aa154bbac5409d8ec0cb725deb38178a40ef7a7c04",
+    "chess_engine/search.py": "ac41d525c7c1684f4dfb73d6d4b9dab4b98f2c6f647dbe4ec859cd9ca76fcbbc",
+    "chess_engine/state.py": "c7afa45f44070505a7e629418d14544056687c0e046152671151417d210482db",
+    "chess_engine/training.py": "36d60fde5c26d6d0b27124edc09ecb97d05605461173cf44c5f60f5248aaf106"
+  },
+  "checkpoint": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "file": "chess_nnue_weights.pt",
+    "bytes": 126069952,
+    "sha256": "8c4339d98f57f4888f0098b1fad0792db2df830e68baa389d60ce5d05d486dc0"
+  }
+}

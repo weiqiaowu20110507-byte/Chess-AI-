@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "name": "king-safety-20261029-candidate",
+  "description": "Phase-aware king safety, coordinated attacks and bounded safe-check pressure; search pruning and 20% NNUE checkpoint unchanged",
+  "created_utc": "2026-10-29T12:52:59.576472+00:00",
+  "source": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "file": "chess_nnue.py",
+    "bytes": 2865,
+    "sha256": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806"
+  },
+  "source_files": {
+    "chess_nnue.py": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+    "chess_engine/__init__.py": "97b212392d10cb1abbbfeb56c8301a1182ec5fa059a5c6d517ce7021bb35db22",
+    "chess_engine/_dependencies.py": "0352b3eb5bedbfc800bf52a24ec85c0df4d1a25de409eafb453d03271e76b512",
+    "chess_engine/board.py": "b8844fcfade9735af437779baef07a10f23ea8ceb1fd30bf924bc7786a5c25e1",
+    "chess_engine/book.py": "61a43b076a1721da0aac2a3da168c49e93797eaac2dd800142513032484eff3c",
+    "chess_engine/cli.py": "e27128cb82a6af4191e08bfd7131116ed100535c31c04c6c086c14fb1026a552",
+    "chess_engine/config.py": "89ff0e38a0fb75c8e975bf3197b5ed20b0aa538fd459750c384aa172ff367b99",
+    "chess_engine/evaluation.py": "046d8e8b44d1a753efc9b1e10eb19154e8b71bd495dd87141e613efe05ab72f4",
+    "chess_engine/network.py": "5fd549fe95c419077d9894aa154bbac5409d8ec0cb725deb38178a40ef7a7c04",
+    "chess_engine/search.py": "ac41d525c7c1684f4dfb73d6d4b9dab4b98f2c6f647dbe4ec859cd9ca76fcbbc",
+    "chess_engine/state.py": "c7afa45f44070505a7e629418d14544056687c0e046152671151417d210482db",
+    "chess_engine/training.py": "36d60fde5c26d6d0b27124edc09ecb97d05605461173cf44c5f60f5248aaf106"
+  },
+  "checkpoint": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/baselines/rating-blend20-20261029-current/chess_nnue_weights.pt",
+    "file": "chess_nnue_weights.pt",
+    "bytes": 126071296,
+    "sha256": "63ae4d301b2268b739d4947ed9c9242d280ce4cfecfac2afc815a36a092fe24f"
+  }
+}

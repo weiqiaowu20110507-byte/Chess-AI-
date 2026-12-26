@@ -1,0 +1,47 @@
+{
+  "production_checkpoint": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+  "previous_checkpoint_sha256": "05be6ba1e3a05870107ca3d8aa475c0a883654ecfe160663e432007edd147990",
+  "new_checkpoint_sha256": "63ae4d301b2268b739d4947ed9c9242d280ce4cfecfac2afc815a36a092fe24f",
+  "previous_checkpoint_backup": "/Users/joewu/Documents/Python project/Python chess/baselines/white-4s-20261029-current/chess_nnue_weights.pt",
+  "model_tensor_sha256": "1871122b37fec042b44673dacab5bdc6ecd14620d1f3941f540aa7f4b6b4f58a",
+  "previous_model_tensor_sha256": "1871122b37fec042b44673dacab5bdc6ecd14620d1f3941f540aa7f4b6b4f58a",
+  "unchanged": [
+    "model",
+    "optimizer",
+    "scheduler",
+    "RNG state",
+    "training counters"
+  ],
+  "eval_blend": 0.2,
+  "evidence": {
+    "kind": "paired_match_provisional",
+    "applied_at_utc": "2026-10-29T11:17:04.539313+00:00",
+    "baseline_blend": 0.438,
+    "selected_blend": 0.2,
+    "baseline_checkpoint_sha256": "05be6ba1e3a05870107ca3d8aa475c0a883654ecfe160663e432007edd147990",
+    "tested_candidate_checkpoint_sha256": "92910a8e110618324c0acfb4f758e9c712ad35308d9711a1c29d30d8bd8e8ddd",
+    "model_tensor_sha256": "1871122b37fec042b44673dacab5bdc6ecd14620d1f3941f540aa7f4b6b4f58a",
+    "match_report": "match_results/blend20_20261029_match.json",
+    "match_report_sha256": "1f301db955beb619c78d3d54271caabec9edc2c3e30c2214693148956fb4334b",
+    "match_games": 20,
+    "match_movetime_seconds": 0.25,
+    "match_wins": 17,
+    "match_draws": 2,
+    "match_losses": 1,
+    "match_score": 0.9,
+    "tactics_report": "match_results/blend20_20261029_tactics.json",
+    "tactics_report_sha256": "e777911274b3203d13c4e72ef1c5084515304f8d04a9ae240f62de95c274aa3f",
+    "tactical_movetime_seconds": 4.0,
+    "training_batches": 0,
+    "pending_match_confirmation": false,
+    "strength_established": false,
+    "limitation": "Short same-model match and four tactical checks; not an Elo calibration."
+  },
+  "verification": {
+    "regression_suite": "python3 -m unittest -q test_chess_nnue",
+    "tests_passed": 97,
+    "tactical_cases_passed": 4,
+    "match_games_replayed_legally": 20,
+    "original_checkpoint_retained": true
+  }
+}

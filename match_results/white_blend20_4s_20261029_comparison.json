@@ -1,0 +1,11 @@
+{
+  "prior_report": "match_results/white_4s_20261029_stockfish1600.json",
+  "updated_report": "match_results/white_blend20_4s_20261029_stockfish1600.json",
+  "prior_blend": 0.438,
+  "updated_blend": 0.2,
+  "model_parameters_unchanged": true,
+  "prior_score": 0.5,
+  "updated_score": 0.5,
+  "same_openings_colors_and_time_control": true,
+  "limitation": "Two stochastic White-only games per setting do not measure an Elo change."
+}

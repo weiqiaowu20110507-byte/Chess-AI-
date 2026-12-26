@@ -1,0 +1,103 @@
+--- a/chess_engine/search.py
++++ b/chess_engine/search.py
+@@ -412,6 +412,15 @@
+         return quiescence(board, alpha, beta, color, deadline=deadline, ply=ply), None
+ 
+     in_check = is_in_check(board, color)
++    if ply > 0:
++        # No move can win sooner than the next ply. Unless we are in
++        # check now, even the fastest loss takes at least two more plies.
++        fastest_win = MATE_SCORE - ply - 1
++        fastest_loss = -MATE_SCORE + ply + (0 if in_check else 2)
++        if fastest_win <= alpha:
++            return fastest_win, None
++        if fastest_loss >= beta:
++            return fastest_loss, None
+     if in_check:
+         depth += 1
+ 
+@@ -478,9 +487,11 @@
+     best_move = None
+     best_val  = -float('inf')
+ 
+-    # Static eval for futility pruning (only at low depths)
++    # A quiet endgame move can force mate on ply three. Futility can
++    # skip it, and LMR can leave a non-capturing mate beyond the horizon.
++    protect_root = ply == 0 and depth == 3 and not in_check and is_endgame(board)
+     static_eval = None
+-    if depth <= 3 and not in_check:
++    if depth <= 3 and not in_check and not protect_root:
+         raw_eval = evaluate(board, color)
+         static_eval = raw_eval if color == 'w' else -raw_eval
+ 
+@@ -513,7 +524,7 @@
+ 
+             # Late Move Reduction — strictly quiet, non-tactical moves only
+             reduction = 0
+-            if (not is_capture and not is_promo
++            if (not protect_root and not is_capture and not is_promo
+                     and not in_check and not gives_check and not is_killer
+                     and not is_in_check(board, color)):   # extra guard
+                 reduction = lmr_reduction(depth, searched_moves)
+@@ -710,6 +721,10 @@
+                         progress_callback(progress)
+                     except Exception:
+                         pass
++                # No deeper iteration can improve on a mate in one.
++                # Honor explicit depth requests for tests and benchmarks.
++                if max_depth is None and val == MATE_SCORE - 1:
++                    break
+ 
+             except SearchCancelled:
+                 cancelled = True
+--- a/test_chess_nnue.py
++++ b/test_chess_nnue.py
+@@ -883,6 +883,48 @@
+             result = engine.apply_move(board, *move)
+             self.assertTrue(engine.is_in_check(result, 'b'))
+             self.assertEqual(engine.legal_moves(result, 'b'), [])
++
++
++class QuietMateTests(unittest.TestCase):
++    def setUp(self):
++        # Keep the probes independent of local checkpoints and tablebases.
++        self.computer = engine.Engine(network=SimpleNamespace(games_trained=0))
++        for name in ('opening_book_move', 'tb_best_move', 'tb_probe_wdl'):
++            mock = patch.object(engine, name, return_value=None)
++            mock.start()
++            self.addCleanup(mock.stop)
++
++    def test_quiet_mate_in_two_at_depth_three(self):
++        position = reference_chess.Board('5k2/8/4K3/6Q1/2p2p2/8/2P5/8 w - - 0 1')
++        for pos, key in ((position, 'g5g6'), (position.mirror(), 'g4g3')):
++            with self.subTest(fen=pos.fen()):
++                board, side = from_fen(pos.fen())
++                before = snapshot(board)
++                self.computer.reset_search()
++                move, info = self.computer.best_move_id(
++                    board, side, time_limit=5, max_depth=3, return_info=True)
++                self.assertEqual(info['completed_depth'], 3)
++                self.assertEqual(engine.move_uci(move), key)
++                self.assertEqual(info['score'], engine.MATE_SCORE - 3)
++                self.assertEqual(snapshot(board), before)
++
++    def test_timed_mate_in_one_stops_after_complete_iteration(self):
++        board, side = from_fen('6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1')
++        updates = []
++        move, info = self.computer.best_move_id(
++            board, side, time_limit=1, return_info=True, progress_callback=updates.append)
++        self.assertEqual(engine.move_uci(move), 'd1d8')
++        self.assertEqual(info['score'], engine.MATE_SCORE - 1)
++        self.assertEqual(info['completed_depth'], 1)
++        self.assertFalse(info['timed_out'])
++        self.assertEqual([row['completed_depth'] for row in updates], [1])
++
++    def test_mate_bounds_preserve_immediate_loss(self):
++        board, side = from_fen('7k/6Q1/5K2/8/8/8/8/8 b - - 1 1')
++        with self.computer.activate():
++            score, _ = engine.negamax(board, 2, -math.inf, -engine.MATE_SCORE + 4,
++                                      side, math.inf, ply=3)
++        self.assertEqual(score, -engine.MATE_SCORE + 3)
+ 
+ 
+ class Phase5SearchTests(unittest.TestCase):

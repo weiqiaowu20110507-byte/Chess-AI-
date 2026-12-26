@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "code-improvements-pre",
+  "description": "Source and weights before the five sequential code improvements on 2026-10-24",
+  "created_utc": "2026-10-24T03:59:57.778712+00:00",
+  "source": {
+    "original_path": "/private/tmp/code_improvements_pre_chess_nnue.py",
+    "file": "chess_nnue.py",
+    "bytes": 202516,
+    "sha256": "ce4277be9aea3d132f2ab461663404b5fa2997474bacac5fe73e3b8da1be5ffa"
+  },
+  "source_files": {
+    "chess_nnue.py": "ce4277be9aea3d132f2ab461663404b5fa2997474bacac5fe73e3b8da1be5ffa"
+  },
+  "checkpoint": {
+    "original_path": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "file": "chess_nnue_weights.pt",
+    "bytes": 126068608,
+    "sha256": "eed6b1bbd1ff41ce96c768ee2bd7b585b6c39b7ff66d1317fd43ceb1c085d188"
+  }
+}

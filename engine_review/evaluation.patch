@@ -1,0 +1,67 @@
+--- a/chess_engine/evaluation.py
++++ b/chess_engine/evaluation.py
+@@ -225,12 +225,12 @@
+     for r in range(8):
+         for c in range(8):
+             p = g[r][c]
+-            if p and p.color == color:
++            if p and p.color == color and p.kind != 'K':
+                 atkers = opp_atk_map.get((r, c), 0)
+                 defnds = atk_map.get((r, c), 0)
+                 if atkers > 0 and defnds == 0:
+                     score -= PIECE_VALUE[p.kind] // 2   # undefended
+-                elif atkers > defnds and p.kind != 'K':
++                elif atkers > defnds:
+                     score -= PIECE_VALUE[p.kind] // 5   # outgunned
+ 
+     # ── Fork detection ────────────────────────────────────────────────────
+@@ -566,7 +566,8 @@
+ 
+             elif p.kind == 'N':
+                 opp_c = 'b' if p.color == 'w' else 'w'
+-                dirn  = 1 if p.color == 'w' else -1
++                # Test the rank an enemy pawn would attack from.
++                dirn  = -1 if p.color == 'w' else 1
+                 # Outpost
+                 centre = {(2,2),(2,3),(2,4),(2,5),(3,2),(3,3),(3,4),(3,5),
+                           (4,2),(4,3),(4,4),(4,5),(5,2),(5,3),(5,4),(5,5)}
+--- a/test_chess_nnue.py
++++ b/test_chess_nnue.py
+@@ -708,6 +708,37 @@
+                     destination / 'chess_nnue.py',
+                     destination / 'chess_nnue_weights.pt')['name'],
+                 'fixture')
++
++
++class StaticTacticsTests(unittest.TestCase):
++    def test_check_does_not_lose_half_a_king(self):
++        position = reference_chess.Board('4k3/8/8/8/8/8/4R3/4K3 b - - 2 1')
++        for pos in (position, position.mirror()):
++            board, side = from_fen(pos.fen())
++            self.assertTrue(engine.is_in_check(board, side))
++            score = engine.evaluate(board, side, nn_weight_override=0.0)
++            self.assertLess(abs(score), 1000)
++            self.assertGreater(score if side == 'b' else -score, 0)
++
++    def test_outpost_checks_pawn_attacks_from_the_correct_rank(self):
++        # Isolate the outpost bonus by switching only the pawn's file.
++        # Suppress the other terms that depend on attack geometry.
++        def score(fen, mirror):
++            pos = reference_chess.Board(fen)
++            board, side = from_fen((pos.mirror() if mirror else pos).fen())
++            with engine.Engine().activate(), patch.object(engine, 'tactical_score', return_value=0), \
++                 patch.object(engine, 'king_safety', return_value=0), \
++                 patch.object(engine, 'pst_score', return_value=0):
++                cp = engine.evaluate(board, side, nn_weight_override=0.0)
++                return -cp if mirror else cp
++
++        for mirror in (False, True):
++            # A black f6 pawn can take Ne5, and has one extra capture (+2 mobility).
++            self.assertEqual(score('4k3/8/6p1/4N3/8/8/8/4K3 w - - 0 1', mirror)
++                             - score('4k3/8/5p2/4N3/8/8/8/4K3 w - - 0 1', mirror), 22)
++            # A black f4 pawn attacks away from e5, just like a g4 pawn.
++            self.assertEqual(score('4k3/8/8/4N3/6p1/8/8/4K3 w - - 0 1', mirror),
++                             score('4k3/8/8/4N3/5p2/8/8/4K3 w - - 0 1', mirror))
+ 
+ 
+ class KingSafetyTests(unittest.TestCase):

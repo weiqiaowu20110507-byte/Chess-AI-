@@ -1,0 +1,562 @@
+{
+  "current": {
+    "position": "italian",
+    "depth": 4,
+    "move": "d1e2",
+    "score": -18,
+    "nodes": 21401,
+    "profiled_seconds": 3.137632499999999,
+    "wall_seconds": 3.137646874994971,
+    "nnue_predict_cumulative_percent": 9.961756961658196,
+    "hotspots": [
+      {
+        "function": "best_move_id",
+        "file": "search.py",
+        "line": 586,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 2.125e-06,
+        "cumulative_seconds": 3.137616792,
+        "cumulative_percent": 99.99949936775582
+      },
+      {
+        "function": "best_move_id",
+        "file": "state.py",
+        "line": 63,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 1.1794000000000001e-05,
+        "cumulative_seconds": 3.1376140840000004,
+        "cumulative_percent": 99.9994130606437
+      },
+      {
+        "function": "_best_move_id",
+        "file": "search.py",
+        "line": 594,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 3.8954e-05,
+        "cumulative_seconds": 3.137591458,
+        "cumulative_percent": 99.99869194368686
+      },
+      {
+        "function": "negamax",
+        "file": "search.py",
+        "line": 398,
+        "primitive_calls": 5,
+        "total_calls": 7608,
+        "own_seconds": 0.04231974,
+        "cumulative_seconds": 3.1367290010000004,
+        "cumulative_percent": 99.97120443519123
+      },
+      {
+        "function": "quiescence",
+        "file": "search.py",
+        "line": 237,
+        "primitive_calls": 4925,
+        "total_calls": 13793,
+        "own_seconds": 0.042392109000000004,
+        "cumulative_seconds": 2.531176104,
+        "cumulative_percent": 80.67152874022055
+      },
+      {
+        "function": "evaluate",
+        "file": "evaluation.py",
+        "line": 554,
+        "primitive_calls": 14014,
+        "total_calls": 14014,
+        "own_seconds": 0.040078244000000006,
+        "cumulative_seconds": 1.6543070450000001,
+        "cumulative_percent": 52.72469114850132
+      },
+      {
+        "function": "_evaluate_uncached",
+        "file": "evaluation.py",
+        "line": 383,
+        "primitive_calls": 8650,
+        "total_calls": 8650,
+        "own_seconds": 0.220817752,
+        "cumulative_seconds": 1.2684188570000001,
+        "cumulative_percent": 40.42598542053604
+      },
+      {
+        "function": "make_move",
+        "file": "board.py",
+        "line": 475,
+        "primitive_calls": 109002,
+        "total_calls": 109002,
+        "own_seconds": 0.15530685800000002,
+        "cumulative_seconds": 0.50438238,
+        "cumulative_percent": 16.075253555029153
+      },
+      {
+        "function": "build_attack_map",
+        "file": "evaluation.py",
+        "line": 190,
+        "primitive_calls": 17300,
+        "total_calls": 17300,
+        "own_seconds": 0.18936227,
+        "cumulative_seconds": 0.48296176700000004,
+        "cumulative_percent": 15.392553684983827
+      },
+      {
+        "function": "_generate_legal_moves",
+        "file": "board.py",
+        "line": 628,
+        "primitive_calls": 13829,
+        "total_calls": 13829,
+        "own_seconds": 0.034915374,
+        "cumulative_seconds": 0.461009174,
+        "cumulative_percent": 14.692898993110255
+      },
+      {
+        "function": "order_moves",
+        "file": "search.py",
+        "line": 181,
+        "primitive_calls": 10379,
+        "total_calls": 10379,
+        "own_seconds": 0.0027438410000000003,
+        "cumulative_seconds": 0.446713862,
+        "cumulative_percent": 14.237290759832458
+      },
+      {
+        "function": "<built-in method builtins.sorted>",
+        "file": "~",
+        "line": 0,
+        "primitive_calls": 10379,
+        "total_calls": 10379,
+        "own_seconds": 0.012750203000000002,
+        "cumulative_seconds": 0.44397002100000005,
+        "cumulative_percent": 14.14984135331337
+      },
+      {
+        "function": "is_in_check",
+        "file": "board.py",
+        "line": 462,
+        "primitive_calls": 157583,
+        "total_calls": 157583,
+        "own_seconds": 0.041667464,
+        "cumulative_seconds": 0.342793613,
+        "cumulative_percent": 10.925231460344705
+      },
+      {
+        "function": "pseudo_legal_moves",
+        "file": "board.py",
+        "line": 610,
+        "primitive_calls": 161148,
+        "total_calls": 161148,
+        "own_seconds": 0.10414604100000001,
+        "cumulative_seconds": 0.340997687,
+        "cumulative_percent": 10.867993208254953
+      },
+      {
+        "function": "legal_moves",
+        "file": "board.py",
+        "line": 640,
+        "primitive_calls": 1882,
+        "total_calls": 1882,
+        "own_seconds": 0.000440947,
+        "cumulative_seconds": 0.319325473,
+        "cumulative_percent": 10.177274521474395
+      },
+      {
+        "function": "predict",
+        "file": "network.py",
+        "line": 454,
+        "primitive_calls": 14014,
+        "total_calls": 14014,
+        "own_seconds": 0.006866032,
+        "cumulative_seconds": 0.31256332400000003,
+        "cumulative_percent": 9.961756961658196
+      },
+      {
+        "function": "_predict_value",
+        "file": "network.py",
+        "line": 443,
+        "primitive_calls": 14014,
+        "total_calls": 14014,
+        "own_seconds": 0.086015613,
+        "cumulative_seconds": 0.301891128,
+        "cumulative_percent": 9.621621652631406
+      },
+      {
+        "function": "_piece_activity",
+        "file": "board.py",
+        "line": 388,
+        "primitive_calls": 263323,
+        "total_calls": 263323,
+        "own_seconds": 0.186798982,
+        "cumulative_seconds": 0.251765205,
+        "cumulative_percent": 8.024050139715216
+      },
+      {
+        "function": "raw_moves",
+        "file": "board.py",
+        "line": 285,
+        "primitive_calls": 167973,
+        "total_calls": 167973,
+        "own_seconds": 0.13085153200000002,
+        "cumulative_seconds": 0.239051166,
+        "cumulative_percent": 7.618838917559659
+      },
+      {
+        "function": "king_safety",
+        "file": "evaluation.py",
+        "line": 264,
+        "primitive_calls": 17300,
+        "total_calls": 17300,
+        "own_seconds": 0.056447332,
+        "cumulative_seconds": 0.23596637,
+        "cumulative_percent": 7.520522878316695
+      },
+      {
+        "function": "<lambda>",
+        "file": "search.py",
+        "line": 183,
+        "primitive_calls": 54108,
+        "total_calls": 54108,
+        "own_seconds": 0.008844138000000001,
+        "cumulative_seconds": 0.226613628,
+        "cumulative_percent": 7.222440104123096
+      },
+      {
+        "function": "move_score",
+        "file": "search.py",
+        "line": 137,
+        "primitive_calls": 54108,
+        "total_calls": 54108,
+        "own_seconds": 0.04482121,
+        "cumulative_seconds": 0.21776949,
+        "cumulative_percent": 6.940567131427918
+      },
+      {
+        "function": "find_king",
+        "file": "board.py",
+        "line": 137,
+        "primitive_calls": 218670,
+        "total_calls": 218670,
+        "own_seconds": 0.197251903,
+        "cumulative_seconds": 0.197251903,
+        "cumulative_percent": 6.286647751130831
+      },
+      {
+        "function": "tactical_score",
+        "file": "evaluation.py",
+        "line": 215,
+        "primitive_calls": 17300,
+        "total_calls": 17300,
+        "own_seconds": 0.137511703,
+        "cumulative_seconds": 0.19704320900000002,
+        "cumulative_percent": 6.279996430429634
+      },
+      {
+        "function": "staged_moves",
+        "file": "search.py",
+        "line": 210,
+        "primitive_calls": 10868,
+        "total_calls": 10868,
+        "own_seconds": 0.005310149,
+        "cumulative_seconds": 0.189489616,
+        "cumulative_percent": 6.039254629087379
+      }
+    ]
+  },
+  "baseline": {
+    "position": "italian",
+    "depth": 4,
+    "move": "d1e2",
+    "score": -18,
+    "nodes": 21401,
+    "profiled_seconds": 4.271267833,
+    "wall_seconds": 4.271301915985532,
+    "nnue_predict_cumulative_percent": 7.672860654346143,
+    "hotspots": [
+      {
+        "function": "best_move_id",
+        "file": "search.py",
+        "line": 586,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 1.8340000000000001e-06,
+        "cumulative_seconds": 4.271254625,
+        "cumulative_percent": 99.9996907709721
+      },
+      {
+        "function": "best_move_id",
+        "file": "state.py",
+        "line": 63,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 1.0958e-05,
+        "cumulative_seconds": 4.271252083,
+        "cumulative_percent": 99.99963125702683
+      },
+      {
+        "function": "_best_move_id",
+        "file": "search.py",
+        "line": 594,
+        "primitive_calls": 1,
+        "total_calls": 1,
+        "own_seconds": 3.9001e-05,
+        "cumulative_seconds": 4.271231917000001,
+        "cumulative_percent": 99.99915912554765
+      },
+      {
+        "function": "negamax",
+        "file": "search.py",
+        "line": 398,
+        "primitive_calls": 5,
+        "total_calls": 7608,
+        "own_seconds": 0.044606901000000004,
+        "cumulative_seconds": 4.270378001,
+        "cumulative_percent": 99.97916702874204
+      },
+      {
+        "function": "quiescence",
+        "file": "search.py",
+        "line": 237,
+        "primitive_calls": 4925,
+        "total_calls": 13793,
+        "own_seconds": 0.0441751,
+        "cumulative_seconds": 3.4330535340000004,
+        "cumulative_percent": 80.37551537920616
+      },
+      {
+        "function": "evaluate",
+        "file": "evaluation.py",
+        "line": 550,
+        "primitive_calls": 14014,
+        "total_calls": 14014,
+        "own_seconds": 0.041666844,
+        "cumulative_seconds": 1.743091492,
+        "cumulative_percent": 40.8096977326685
+      },
+      {
+        "function": "_evaluate_uncached",
+        "file": "evaluation.py",
+        "line": 379,
+        "primitive_calls": 8650,
+        "total_calls": 8650,
+        "own_seconds": 0.227203711,
+        "cumulative_seconds": 1.33845787,
+        "cumulative_percent": 31.336313299274206
+      },
+      {
+        "function": "order_moves",
+        "file": "search.py",
+        "line": 181,
+        "primitive_calls": 10379,
+        "total_calls": 10379,
+        "own_seconds": 0.002976942,
+        "cumulative_seconds": 1.251295593,
+        "cumulative_percent": 29.295648082108933
+      },
+      {
+        "function": "<built-in method builtins.sorted>",
+        "file": "~",
+        "line": 0,
+        "primitive_calls": 10379,
+        "total_calls": 10379,
+        "own_seconds": 0.013223708,
+        "cumulative_seconds": 1.2483186510000002,
+        "cumulative_percent": 29.22595116502497
+      },
+      {
+        "function": "see_capture",
+        "file": "evaluation.py",
+        "line": 682,
+        "primitive_calls": 25810,
+        "total_calls": 25810,
+        "own_seconds": 0.01902155,
+        "cumulative_seconds": 1.187162745,
+        "cumulative_percent": 27.79415366622363
+      },
+      {
+        "function": "see",
+        "file": "evaluation.py",
+        "line": 621,
+        "primitive_calls": 19601,
+        "total_calls": 19601,
+        "own_seconds": 0.044709617,
+        "cumulative_seconds": 1.159859247,
+        "cumulative_percent": 27.15491728331521
+      },
+      {
+        "function": "_least_attacker",
+        "file": "evaluation.py",
+        "line": 597,
+        "primitive_calls": 34239,
+        "total_calls": 34239,
+        "own_seconds": 0.332590498,
+        "cumulative_seconds": 1.0525021700000001,
+        "cumulative_percent": 24.641446314097255
+      },
+      {
+        "function": "<lambda>",
+        "file": "search.py",
+        "line": 183,
+        "primitive_calls": 54108,
+        "total_calls": 54108,
+        "own_seconds": 0.009056156000000001,
+        "cumulative_seconds": 1.029586841,
+        "cumulative_percent": 24.104946850800776
+      },
+      {
+        "function": "move_score",
+        "file": "search.py",
+        "line": 137,
+        "primitive_calls": 54108,
+        "total_calls": 54108,
+        "own_seconds": 0.046947503,
+        "cumulative_seconds": 1.020530685,
+        "cumulative_percent": 23.89292184197244
+      },
+      {
+        "function": "raw_moves",
+        "file": "board.py",
+        "line": 285,
+        "primitive_calls": 660700,
+        "total_calls": 660700,
+        "own_seconds": 0.439914835,
+        "cumulative_seconds": 0.798220496,
+        "cumulative_percent": 18.688139615898447
+      },
+      {
+        "function": "make_move",
+        "file": "board.py",
+        "line": 475,
+        "primitive_calls": 109002,
+        "total_calls": 109002,
+        "own_seconds": 0.161153811,
+        "cumulative_seconds": 0.517390641,
+        "cumulative_percent": 12.113280206935691
+      },
+      {
+        "function": "build_attack_map",
+        "file": "evaluation.py",
+        "line": 186,
+        "primitive_calls": 17300,
+        "total_calls": 17300,
+        "own_seconds": 0.19389065100000002,
+        "cumulative_seconds": 0.49235349700000003,
+        "cumulative_percent": 11.52710427559835
+      },
+      {
+        "function": "_generate_legal_moves",
+        "file": "board.py",
+        "line": 628,
+        "primitive_calls": 13829,
+        "total_calls": 13829,
+        "own_seconds": 0.0360397,
+        "cumulative_seconds": 0.46794768800000003,
+        "cumulative_percent": 10.955709318545093
+      },
+      {
+        "function": "staged_moves",
+        "file": "search.py",
+        "line": 210,
+        "primitive_calls": 10868,
+        "total_calls": 10868,
+        "own_seconds": 0.005700917000000001,
+        "cumulative_seconds": 0.407129907,
+        "cumulative_percent": 9.531828087541053
+      },
+      {
+        "function": "is_in_check",
+        "file": "board.py",
+        "line": 462,
+        "primitive_calls": 163362,
+        "total_calls": 163362,
+        "own_seconds": 0.044876393,
+        "cumulative_seconds": 0.36116784,
+        "cumulative_percent": 8.455752580290136
+      },
+      {
+        "function": "pseudo_legal_moves",
+        "file": "board.py",
+        "line": 610,
+        "primitive_calls": 161148,
+        "total_calls": 161148,
+        "own_seconds": 0.106775042,
+        "cumulative_seconds": 0.338436583,
+        "cumulative_percent": 7.923562657092687
+      },
+      {
+        "function": "predict",
+        "file": "network.py",
+        "line": 454,
+        "primitive_calls": 14014,
+        "total_calls": 14014,
+        "own_seconds": 0.007129121,
+        "cumulative_seconds": 0.32772842900000004,
+        "cumulative_percent": 7.672860654346143
+      },
+      {
+        "function": "legal_moves",
+        "file": "board.py",
+        "line": 640,
+        "primitive_calls": 1882,
+        "total_calls": 1882,
+        "own_seconds": 0.00046410500000000003,
+        "cumulative_seconds": 0.32328315100000005,
+        "cumulative_percent": 7.568786684419565
+      },
+      {
+        "function": "_predict_value",
+        "file": "network.py",
+        "line": 443,
+        "primitive_calls": 14014,
+        "total_calls": 14014,
+        "own_seconds": 0.090818615,
+        "cumulative_seconds": 0.316598961,
+        "cumulative_percent": 7.41229474194858
+      },
+      {
+        "function": "king_safety",
+        "file": "evaluation.py",
+        "line": 260,
+        "primitive_calls": 17300,
+        "total_calls": 17300,
+        "own_seconds": 0.09174391000000001,
+        "cumulative_seconds": 0.283806593,
+        "cumulative_percent": 6.644551549947255
+      }
+    ]
+  },
+  "artifacts": {
+    "current_source": "/Users/joewu/Documents/Python project/Python chess/chess_nnue.py",
+    "current_source_sha256": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+    "current_source_files": {
+      "chess_nnue.py": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+      "chess_engine/__init__.py": "97b212392d10cb1abbbfeb56c8301a1182ec5fa059a5c6d517ce7021bb35db22",
+      "chess_engine/_dependencies.py": "0352b3eb5bedbfc800bf52a24ec85c0df4d1a25de409eafb453d03271e76b512",
+      "chess_engine/board.py": "1be42fe56d2a95748c1b36fb7e4fce972f75e8f44e2a5d54ab644e86d8c17be4",
+      "chess_engine/book.py": "61a43b076a1721da0aac2a3da168c49e93797eaac2dd800142513032484eff3c",
+      "chess_engine/cli.py": "e27128cb82a6af4191e08bfd7131116ed100535c31c04c6c086c14fb1026a552",
+      "chess_engine/config.py": "89ff0e38a0fb75c8e975bf3197b5ed20b0aa538fd459750c384aa172ff367b99",
+      "chess_engine/evaluation.py": "245a31d3977152c9e780813797c9d86990b5586aef412ccbec6deb9c67f1f20f",
+      "chess_engine/network.py": "5fd549fe95c419077d9894aa154bbac5409d8ec0cb725deb38178a40ef7a7c04",
+      "chess_engine/search.py": "ac41d525c7c1684f4dfb73d6d4b9dab4b98f2c6f647dbe4ec859cd9ca76fcbbc",
+      "chess_engine/state.py": "c7afa45f44070505a7e629418d14544056687c0e046152671151417d210482db",
+      "chess_engine/training.py": "36d60fde5c26d6d0b27124edc09ecb97d05605461173cf44c5f60f5248aaf106"
+    },
+    "baseline_source": "/Users/joewu/Documents/Python project/Python chess/baselines/nontraining-20261028-pre/chess_nnue.py",
+    "baseline_source_sha256": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+    "baseline_source_files": {
+      "chess_nnue.py": "fdac86255b4fff65ef83b231ab434b4e35ce8ba8dd665f9897773c9eeeab2806",
+      "chess_engine/__init__.py": "97b212392d10cb1abbbfeb56c8301a1182ec5fa059a5c6d517ce7021bb35db22",
+      "chess_engine/_dependencies.py": "0352b3eb5bedbfc800bf52a24ec85c0df4d1a25de409eafb453d03271e76b512",
+      "chess_engine/board.py": "1be42fe56d2a95748c1b36fb7e4fce972f75e8f44e2a5d54ab644e86d8c17be4",
+      "chess_engine/book.py": "61a43b076a1721da0aac2a3da168c49e93797eaac2dd800142513032484eff3c",
+      "chess_engine/cli.py": "e27128cb82a6af4191e08bfd7131116ed100535c31c04c6c086c14fb1026a552",
+      "chess_engine/config.py": "89ff0e38a0fb75c8e975bf3197b5ed20b0aa538fd459750c384aa172ff367b99",
+      "chess_engine/evaluation.py": "c8b10d0b88d7b9314d170ea5ad017496cd066a01989e648b62d0fb20c45fdf07",
+      "chess_engine/network.py": "5fd549fe95c419077d9894aa154bbac5409d8ec0cb725deb38178a40ef7a7c04",
+      "chess_engine/search.py": "ac41d525c7c1684f4dfb73d6d4b9dab4b98f2c6f647dbe4ec859cd9ca76fcbbc",
+      "chess_engine/state.py": "c7afa45f44070505a7e629418d14544056687c0e046152671151417d210482db",
+      "chess_engine/training.py": "36d60fde5c26d6d0b27124edc09ecb97d05605461173cf44c5f60f5248aaf106"
+    },
+    "checkpoint": "/Users/joewu/Documents/Python project/Python chess/chess_nnue_weights.pt",
+    "checkpoint_sha256": "8c4339d98f57f4888f0098b1fad0792db2df830e68baa389d60ce5d05d486dc0"
+  }
+}

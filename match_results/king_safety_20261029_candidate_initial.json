@@ -1,0 +1,126 @@
+{
+  "rows": [
+    {
+      "case_move": 17,
+      "move": "c4d3",
+      "san": "Bd3",
+      "static": 350,
+      "eval": {
+        "contract": "runtime_cp_v1",
+        "classical_cp": 242,
+        "neural_cp": 785,
+        "blend": 0.2,
+        "post_blend_cp": 0,
+        "forced_cp": null
+      },
+      "search": {
+        "source": "search",
+        "completed_depth": 5,
+        "score": 197,
+        "main_nodes": 17915,
+        "qnodes": 37727,
+        "nodes": 55642,
+        "elapsed_seconds": 4.0000898750149645,
+        "nps": 13910.187455423571,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 495,
+        "pvs_researches": 3,
+        "lmr_researches": 10,
+        "move": "c4d3",
+        "pv": [
+          "c4d3",
+          "c8e6",
+          "d3f5",
+          "e8f8",
+          "g2g4"
+        ]
+      },
+      "oracle_cp": -133
+    },
+    {
+      "case_move": 38,
+      "move": "g1h2",
+      "san": "Kh2",
+      "static": 103,
+      "eval": {
+        "contract": "runtime_cp_v1",
+        "classical_cp": -90,
+        "neural_cp": 877,
+        "blend": 0.2,
+        "post_blend_cp": 0,
+        "forced_cp": null
+      },
+      "search": {
+        "source": "search",
+        "completed_depth": 5,
+        "score": 19,
+        "main_nodes": 21393,
+        "qnodes": 36761,
+        "nodes": 58154,
+        "elapsed_seconds": 4.000118541996926,
+        "nps": 14538.069157062668,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 688,
+        "pvs_researches": 8,
+        "lmr_researches": 24,
+        "move": "g1h2",
+        "pv": [
+          "g1h2",
+          "d4f2",
+          "a3a4",
+          "e6c6",
+          "h2h1"
+        ]
+      },
+      "oracle_cp": -855
+    },
+    {
+      "case_move": 42,
+      "move": "d1d2",
+      "san": "Rd2",
+      "static": 205,
+      "eval": {
+        "contract": "runtime_cp_v1",
+        "classical_cp": 38,
+        "neural_cp": 877,
+        "blend": 0.2,
+        "post_blend_cp": 0,
+        "forced_cp": null
+      },
+      "search": {
+        "source": "search",
+        "completed_depth": 7,
+        "score": 13,
+        "main_nodes": 33136,
+        "qnodes": 37245,
+        "nodes": 70381,
+        "elapsed_seconds": 4.000149916973896,
+        "nps": 17594.590568056272,
+        "timed_out": true,
+        "cancelled": false,
+        "requested_time_seconds": 4.0,
+        "requested_max_depth": null,
+        "pvs_null_window_searches": 1154,
+        "pvs_researches": 15,
+        "lmr_researches": 39,
+        "move": "d1d2",
+        "pv": [
+          "d1d2",
+          "g4h5",
+          "g1h2",
+          "c6c3",
+          "f2f3",
+          "c3b3",
+          "d2d5"
+        ]
+      },
+      "oracle_cp": -964
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "case_move": 38,
+      "move": "b5b8",
+      "static": 63,
+      "eval": {
+        "contract": "runtime_cp_v1",
+        "classical_cp": -140,
+        "neural_cp": 877,
+        "blend": 0.2,
+        "post_blend_cp": 0,
+        "forced_cp": null
+      },
+      "search": {
+        "source": "search",
+        "completed_depth": 6,
+        "score": -63,
+        "main_nodes": 29245,
+        "qnodes": 56695,
+        "nodes": 85940,
+        "elapsed_seconds": 6.13044695800636,
+        "nps": 14018.55371862608,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60,
+        "requested_max_depth": 6,
+        "pvs_null_window_searches": 944,
+        "pvs_researches": 9,
+        "lmr_researches": 29,
+        "move": "b5b8",
+        "pv": [
+          "b5b8",
+          "g4h5",
+          "b8b7",
+          "e6c6",
+          "b7b5",
+          "h5g6"
+        ]
+      }
+    },
+    {
+      "case_move": 42,
+      "move": "d1d2",
+      "static": 205,
+      "eval": {
+        "contract": "runtime_cp_v1",
+        "classical_cp": 38,
+        "neural_cp": 877,
+        "blend": 0.2,
+        "post_blend_cp": 0,
+        "forced_cp": null
+      },
+      "search": {
+        "source": "search",
+        "completed_depth": 7,
+        "score": 8,
+        "main_nodes": 21208,
+        "qnodes": 22301,
+        "nodes": 43509,
+        "elapsed_seconds": 2.509011040965561,
+        "nps": 17341.095471328066,
+        "timed_out": false,
+        "cancelled": false,
+        "requested_time_seconds": 60,
+        "requested_max_depth": 7,
+        "pvs_null_window_searches": 716,
+        "pvs_researches": 3,
+        "lmr_researches": 30,
+        "move": "d1d2",
+        "pv": [
+          "d1d2",
+          "c6c1",
+          "g1h2",
+          "g4h5",
+          "b3b4",
+          "h5g6",
+          "d2d6"
+        ]
+      }
+    }
+  ]
+}
